@@ -19,7 +19,7 @@ The Indonesian Quranic Corpus is developed with Claude Code subagents defined in
 Claude Code subagents cannot start other subagents. The **main Claude Code session acts as Chief AI Officer** and runs the workflow in `WORKFLOW.md`: it delegates to specialists, collects their reports, and performs final integration. The `project-manager` agent is used for planning, briefs, reviews, and roadmap maintenance.
 
 ## Existing specialist helpers (kept, not removed)
-Eleven agents created earlier stay available. They are narrower helpers that work under one of the core roles:
+Twelve helper agents stay available. They are narrower helpers that work under one of the core roles:
 
 | Helper | Works under | Notes |
 |---|---|---|
@@ -27,6 +27,7 @@ Eleven agents created earlier stay available. They are narrower helpers that wor
 | `anotator-irab.md` | Arabic Linguistics Specialist + Corpus Data Engineer | Writes word/segment/i‘rāb/treebank data |
 | `leksikograf-akar.md` | Arabic Linguistics Specialist | Root dictionary (`ROOTS`) |
 | `penyelaras-terjemahan.md` | Corpus Data Engineer | Translations and `SELARAS` alignment |
+| `pengampu-terjemahan-muhammadiyah.md` | Corpus Data Engineer | QuranMu Digital (Muhammadiyah) translation layer via `tools/pasang-muhammadiyah.js`; tracks official Muhammadiyah sources (Majelis Tarjih) |
 | `peneliti-makna-tafsir.md` | Academic Research Specialist | Contextual meaning and sourced tafsir summaries |
 | `validator-data.md` | QA Engineer + Corpus Data Engineer | Internal consistency checks (report only) |
 | `pengawas-qac.md` | Arabic Linguistics Specialist | Comparison with Quranic Arabic Corpus (report only) |
