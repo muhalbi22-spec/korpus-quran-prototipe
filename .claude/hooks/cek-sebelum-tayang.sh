@@ -14,6 +14,7 @@ peringatan=()
 node --check worker.js >/dev/null 2>&1 || gagal+=("node --check worker.js gagal (galat sintaks di worker.js)")
 node tools/buat-corpus.js --cek >/dev/null 2>&1 || gagal+=("node tools/buat-corpus.js --cek gagal (corpus.json tidak sesuai index.html)")
 node tools/pulihkan-tanzil.js --cek >/dev/null 2>&1 || gagal+=("node tools/pulihkan-tanzil.js --cek gagal (teks Arab berbeda dari Tanzil)")
+node tools/pasang-thalib.js --cek >/dev/null 2>&1 || gagal+=("node tools/pasang-thalib.js --cek gagal (blok THALIB berbeda dari data/sumber/thalib-tarjamah-tafsiriyah.json)")
 node tools/pasang-hassan.js --cek >/dev/null 2>&1 || gagal+=("node tools/pasang-hassan.js --cek gagal (blok HASSAN berbeda dari data/sumber/hassan-alfurqan-terjemahan.json)")
 node tools/pasang-muhammadiyah.js --cek >/dev/null 2>&1 || gagal+=("node tools/pasang-muhammadiyah.js --cek gagal (blok MUHAMMADIYAH berbeda dari data/sumber/quranmu-terjemahan-id.json)")
 

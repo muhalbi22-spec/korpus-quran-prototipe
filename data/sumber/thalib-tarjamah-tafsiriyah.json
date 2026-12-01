@@ -1,0 +1,593 @@
+{
+ "sumber": "Al-Qur’anul Karim Tarjamah Tafsiriyah",
+ "penerjemah": "Al-Ustadz Muhammad Thalib (asisten penerjemah: Slamet Suripto; editor: Tim MU-Media)",
+ "penerbit": "CV Qolam Mas, Solo",
+ "tahun": "Cetakan Pertama, Dzulhijjah 1433 H/November 2012",
+ "berkas": "Al Quran Terjemah Tafsiriyah.pdf (501 halaman PDF, pindaian dengan lapisan OCR; SHA-256 di kolom sha256)",
+ "sha256": "ad83a66ed1430a9e06541caf2fdfc17106b4090dd9de8e54c140201f6c1b6d09",
+ "cara": "Ditranskripsikan dari gambar halaman pindaian (bukan dari lapisan OCR, yang banyak salah baca), lalu dibandingkan otomatis dengan lapisan OCR per ayat. Judul subbagian tematik (mis. \"CIRI ORANG MUKMIN\") tidak dimuat. Pemenggalan kata di akhir baris disambung kembali. Tanda petik ganda diseragamkan menjadi \", apostrof menjadi ’. Ejaan dan tanda baca dipertahankan seperti cetakan.",
+ "status": "transkripsi mesin (AI) dari pindaian, belum dicocokkan manusia dengan buku cetak",
+ "halaman": "Nomor halaman buku (bukan halaman PDF): Al-Fatihah 2, Al-Baqarah 3–4, Juz ’Amma 479–485. Halaman PDF = halaman buku + 11.",
+ "pemetaan": {
+  "2:1": "Basmalah Al-Baqarah dicetak tanpa nomor; penomoran ayat sama dengan Tanzil (Al-Fatihah: basmalah = ayat 1)."
+ },
+ "ragu": {
+  "96:9": "Ayat 9 berakhir tanpa tanda baca dan kalimatnya bersambung ke ayat 10, sesuai cetakan.",
+  "102:1": "Tanpa tanda baca di akhir ayat, sesuai cetakan.",
+  "113:1": "Tanpa tanda baca di akhir ayat, sesuai cetakan."
+ },
+ "data": {
+  "1:1": {
+   "h": 2,
+   "t": "Dengan nama Allah yang Mahaluas dan kekal belas kasih-Nya kepada orang mukmin, serta Maha Penyayang kepada semua makhluk-Nya."
+  },
+  "1:2": {
+   "h": 2,
+   "t": "Segala ungkapan puji dan syukur hanyalah berhak ditujukan kepada Allah, Pengatur dan Penguasa alam semesta,"
+  },
+  "1:3": {
+   "h": 2,
+   "t": "Yang Mahaluas dan kekal belas kasih-Nya kepada orang mukmin, serta Maha Penyayang kepada semua makhluk-Nya,"
+  },
+  "1:4": {
+   "h": 2,
+   "t": "Tuhan yang menguasai hari pembalasan."
+  },
+  "1:5": {
+   "h": 2,
+   "t": "Hanya kepada-Mu kami taat dan tunduk, dan hanya kepada-Mu kami memohon pertolongan untuk menaati-Mu."
+  },
+  "1:6": {
+   "h": 2,
+   "t": "Tuntunlah kami mengikuti Islam,"
+  },
+  "1:7": {
+   "h": 2,
+   "t": "yaitu agama yang diikuti oleh orang-orang yang telah Engkau karuniai hidayah Islam sampai mati, bukan agama kaum Yahudi yang dihinakan oleh Allah, dan bukan pula agama kaum Nasrani yang menolak kenabian Muhammad."
+  },
+  "2:1": {
+   "h": 3,
+   "t": "Alif Laam Miim."
+  },
+  "2:2": {
+   "h": 3,
+   "t": "Itulah Al-Qur’an yang tidak diragukan datangnya benar-benar dari Allah, menjadi petunjuk bagi orang-orang yang taat kepada Allah dan bertauhid,"
+  },
+  "2:3": {
+   "h": 3,
+   "t": "yaitu orang-orang yang beriman kepada yang ghaib, melaksanakan shalat, dan mengeluarkan zakat dari harta yang Kami karuniakan kepada mereka,"
+  },
+  "2:4": {
+   "h": 3,
+   "t": "dan orang-orang yang beriman kepada Al-Qur’an yang diturunkan kepada Muhammad dan kitab-kitab yang diturunkan kepada rasul-rasul sebelum Muhammad, serta mereka meyakini adanya hari akhirat."
+  },
+  "2:5": {
+   "h": 4,
+   "t": "Mereka itulah orang-orang yang mengikuti Islam, agama yang datang dari Tuhannya; dan mereka itulah orang-orang yang beruntung di akhirat."
+  },
+  "2:6": {
+   "h": 4,
+   "t": "Wahai Muhammad, sesungguhnya orang-orang kafir selalu mengingkari keesaan Allah dan kerasulanmu. Bagi mereka sama saja, engkau ancam dengan adzab akhirat atau tidak kamu ancam, mereka tetap tidak akan beriman."
+  },
+  "96:1": {
+   "h": 479,
+   "t": "Wahai Muhammad, bacalah dengan nama Tuhanmu yang telah menciptakan manusia."
+  },
+  "96:2": {
+   "h": 479,
+   "t": "Allah telah menciptakan manusia dari segumpal darah."
+  },
+  "96:3": {
+   "h": 479,
+   "t": "Wahai Muhammad, bacalah Al-Qur’an. Tuhanmu adalah Tuhan Yang Mahamulia."
+  },
+  "96:4": {
+   "h": 479,
+   "t": "Tuhan yang mengajari manusia menulis dengan pena."
+  },
+  "96:5": {
+   "h": 479,
+   "t": "Tuhan yang mengajarkan kepada manusia hal-hal yang sebelumnya tidak diketahuinya."
+  },
+  "96:6": {
+   "h": 479,
+   "t": "Memang benar, manusia itu sangat durhaka kepada Tuhannya."
+  },
+  "96:7": {
+   "h": 479,
+   "t": "Karena manusia merasa dirinya kaya."
+  },
+  "96:8": {
+   "h": 479,
+   "t": "Wahai Muhammad, manusia pasti akan dikembalikan kepada Tuhanmu."
+  },
+  "96:9": {
+   "h": 479,
+   "t": "Wahai Muhammad, apakah engkau tidak mengetahui ada orang kafir yang menghalangi"
+  },
+  "96:10": {
+   "h": 479,
+   "t": "hamba Allah untuk melakukan shalat?"
+  },
+  "96:11": {
+   "h": 479,
+   "t": "Wahai orang kafir, apakah engkau tidak tahu bahwa Muhammad mengikuti hidayah Tuhannya,"
+  },
+  "96:12": {
+   "h": 479,
+   "t": "dan menyuruh manusia untuk taat kepada Allah dan bertauhid?"
+  },
+  "96:13": {
+   "h": 479,
+   "t": "Wahai Muhammad, apakah engkau tidak tahu bahwa orang kafir itu mendustakan dan mengingkari keesaan Allah?"
+  },
+  "96:14": {
+   "h": 479,
+   "t": "Apakah orang kafir itu tidak tahu bahwa Allah benar-benar melihat semua perbuatannya?"
+  },
+  "96:15": {
+   "h": 479,
+   "t": "Wahai orang kafir, jangan begitu. Jika orang kafir itu tidak mau berhenti dari berbuat durhaka, pasti Kami akan menarik jambulnya dengan kuat ke dalam neraka."
+  },
+  "96:16": {
+   "h": 479,
+   "t": "Jambul seorang pendusta lagi suka berbuat dosa."
+  },
+  "96:17": {
+   "h": 479,
+   "t": "Karena itu, hendaklah orang kafir itu memanggil sekutunya."
+  },
+  "96:18": {
+   "h": 479,
+   "t": "Kami akan memanggil malaikat Zabaaniyah."
+  },
+  "96:19": {
+   "h": 479,
+   "t": "Wahai orang kafir, jangan begitu. Wahai Muhammad, janganlah engkau turuti kemauan orang kafir itu. Tetapi taatlah engkau kepada Allah dan beribadahlah hanya kepada-Nya."
+  },
+  "97:1": {
+   "h": 479,
+   "t": "Kami telah menurunkan Al-Qur’an pada malam yang sangat mulia di bulan Ramadhan."
+  },
+  "97:2": {
+   "h": 479,
+   "t": "Wahai Muhammad, apakah engkau tahu tentang malam yang sangat mulia itu?"
+  },
+  "97:3": {
+   "h": 480,
+   "t": "Malam yang sangat mulia itu lebih baik daripada seribu bulan."
+  },
+  "97:4": {
+   "h": 480,
+   "t": "Pada malam itu Jibril dan para malaikat turun atas perintah Tuhan mereka untuk membawa semua ketetapan."
+  },
+  "97:5": {
+   "h": 480,
+   "t": "Malam yang mulia itu berlangsung terus sampai waktu Shubuh."
+  },
+  "98:1": {
+   "h": 480,
+   "t": "Orang-orang kafir, baik kaum Yahudi, kaum Nasrani, maupun kaum musyrik, semula mereka sepakat untuk tidak meninggalkan agama mereka sampai datangnya Muhammad,"
+  },
+  "98:2": {
+   "h": 480,
+   "t": "seorang rasul Allah yang membacakan lembaran-lembaran Al-Qur’an."
+  },
+  "98:3": {
+   "h": 480,
+   "t": "Lembaran-lembaran Al-Qur’an itu berisi ajaran-ajaran yang benar."
+  },
+  "98:4": {
+   "h": 480,
+   "t": "Setelah Muhammad datang kepada kaum Yahudi dan Nasrani, sebagian mereka mengimaninya dan sebagian lain mengingkarinya."
+  },
+  "98:5": {
+   "h": 480,
+   "t": "Padahal kaum Yahudi dan Nasrani dahulu telah disuruh untuk mengimani Muhammad, dan menaati agama yang dibawanya dari Allah dengan ikhlas, melaksanakan shalat dengan sempurna, dan menunaikan zakat. Itulah agama tauhid yang sebenarnya."
+  },
+  "98:6": {
+   "h": 480,
+   "t": "Orang-orang kafir dari kaum Yahudi, kaum Nasrani, dan kaum musyrik benar-benar akan masuk neraka Jahanam. Mereka kekal di dalamnya. Mereka adalah manusia yang paling jahat."
+  },
+  "98:7": {
+   "h": 480,
+   "t": "Adapun orang-orang yang beriman dan beramal shalih adalah manusia yang paling baik."
+  },
+  "98:8": {
+   "h": 480,
+   "t": "Mereka mendapat pahala surga-surga ‘Adn dari Tuhan mereka. Di bawah surga mengalir sungai-sungai. Mereka kekal di dalamnya untuk selama-lamanya. Allah ridha kepada mereka dan mereka pun ridha menerima pahala dari Allah. Surga itulah pahala bagi orang-orang yang takut siksa Tuhan mereka."
+  },
+  "99:1": {
+   "h": 480,
+   "t": "Ketika bumi digoncangkan dengan goncangan hebat."
+  },
+  "99:2": {
+   "h": 480,
+   "t": "Kemudian bumi mengeluarkan semua isi perutnya."
+  },
+  "99:3": {
+   "h": 480,
+   "t": "Pada saat itu manusia berkata: \"Apa gerangan yang terjadi?\""
+  },
+  "99:4": {
+   "h": 480,
+   "t": "Pada hari kiamat, semua peristiwa akan diungkap."
+  },
+  "99:5": {
+   "h": 480,
+   "t": "Wahai Muhammad, Tuhanmu akan menyuruh bumi untuk mengeluarkan isinya."
+  },
+  "99:6": {
+   "h": 480,
+   "t": "Pada hari kiamat, manusia bangkit dari kuburnya dengan berbondong-bondong untuk menyaksikan catatan amal masing-masing."
+  },
+  "99:7": {
+   "h": 481,
+   "t": "Siapa saja yang beramal shalih walaupun sebesar debu, ia akan menyaksikan pahalanya kelak di akhirat."
+  },
+  "99:8": {
+   "h": 481,
+   "t": "Siapa saja yang berbuat dosa walaupun sebesar debu, ia juga akan menyaksikan hukumannya kelak di akhirat."
+  },
+  "100:1": {
+   "h": 481,
+   "t": "Demi kuda-kuda penyerang yang berlari terengah-engah di medan perang."
+  },
+  "100:2": {
+   "h": 481,
+   "t": "Demi kaki-kaki kuda yang memercikkan api bagaikan kilat."
+  },
+  "100:3": {
+   "h": 481,
+   "t": "Demi kuda-kuda yang menyerbu di medan perang pada pagi hari,"
+  },
+  "100:4": {
+   "h": 481,
+   "t": "yang menerbangkan debu-debu,"
+  },
+  "100:5": {
+   "h": 481,
+   "t": "dan menerobos ke tengah-tengah musuh."
+  },
+  "100:6": {
+   "h": 481,
+   "t": "Manusia itu sangat ingkar kepada Tuhannya."
+  },
+  "100:7": {
+   "h": 481,
+   "t": "Manusia menjadi saksi atas keingkarannya sendiri kepada Tuhannya."
+  },
+  "100:8": {
+   "h": 481,
+   "t": "Manusia sangat besar cintanya kepada harta."
+  },
+  "100:9": {
+   "h": 481,
+   "t": "Mengapa manusia tidak mau menyadari bahwa dia kelak akan dibangkitkan dari kuburnya,"
+  },
+  "100:10": {
+   "h": 481,
+   "t": "dan isi hatinya akan diungkap?"
+  },
+  "100:11": {
+   "h": 481,
+   "t": "Pada hari kiamat, Tuhan mereka akan memberitahukan semua catatan amal mereka kepada mereka."
+  },
+  "101:1": {
+   "h": 481,
+   "t": "Peristiwa yang mencekam."
+  },
+  "101:2": {
+   "h": 481,
+   "t": "Apakah peristiwa yang mencekam itu?"
+  },
+  "101:3": {
+   "h": 481,
+   "t": "Wahai Muhammad, apakah kamu tahu tentang peristiwa yang mencekam itu?"
+  },
+  "101:4": {
+   "h": 481,
+   "t": "Peristiwa yang mencekam adalah saat manusia berjatuhan bagaikan laron-laron yang berguguran."
+  },
+  "101:5": {
+   "h": 481,
+   "t": "Gunung-gunung bagaikan bulu-bulu yang beterbangan."
+  },
+  "101:6": {
+   "h": 481,
+   "t": "Siapa saja yang bobot amal shalihnya lebih berat daripada dosanya,"
+  },
+  "101:7": {
+   "h": 481,
+   "t": "dia akan hidup dalam surga yang menyenangkan."
+  },
+  "101:8": {
+   "h": 481,
+   "t": "Adapun siapa saja yang bobot dosanya lebih berat daripada amal shalihnya,"
+  },
+  "101:9": {
+   "h": 481,
+   "t": "tempat tinggalnya adalah neraka Hawiyah."
+  },
+  "101:10": {
+   "h": 481,
+   "t": "Wahai Muhammad, apakah kamu tahu tentang neraka Hawiyah itu?"
+  },
+  "101:11": {
+   "h": 481,
+   "t": "Neraka Hawiyah adalah api neraka yang sangat panas dan dapat melelehkan apa saja yang dibakarnya."
+  },
+  "102:1": {
+   "h": 482,
+   "t": "Wahai manusia, kalian disibukkan oleh perlombaan membanggakan kekayaan"
+  },
+  "102:2": {
+   "h": 482,
+   "t": "sampai kalian masuk ke liang kubur."
+  },
+  "102:3": {
+   "h": 482,
+   "t": "Wahai manusia, jangan begitu. Kalian kelak akan tahu."
+  },
+  "102:4": {
+   "h": 482,
+   "t": "Wahai manusia, jangan begitu. Kalian kelak akan tahu."
+  },
+  "102:5": {
+   "h": 482,
+   "t": "Wahai manusia, sekiranya kalian yakin akan adanya akhirat, kalian tidak akan berbuat begitu."
+  },
+  "102:6": {
+   "h": 482,
+   "t": "Sungguh kalian akan menyaksikan adzab neraka Jahim."
+  },
+  "102:7": {
+   "h": 482,
+   "t": "Sungguh kalian akan menyaksikan adzab neraka Jahim dengan mata kepala sendiri."
+  },
+  "102:8": {
+   "h": 482,
+   "t": "Pada hari kiamat, kalian akan ditanyai tentang semua nikmat yang telah kalian terima di dunia."
+  },
+  "103:1": {
+   "h": 482,
+   "t": "Demi masa,"
+  },
+  "103:2": {
+   "h": 482,
+   "t": "Semua manusia kelak akan celaka di akhirat."
+  },
+  "103:3": {
+   "h": 482,
+   "t": "Orang-orang yang tidak celaka di akhirat kelak hanyalah orang-orang yang beriman dan beramal shalih, mengajak manusia untuk bertauhid, dan beramal shalih dengan penuh kesabaran."
+  },
+  "104:1": {
+   "h": 482,
+   "t": "Amat celaka orang yang suka mencemooh dan suka menggunjing."
+  },
+  "104:2": {
+   "h": 482,
+   "t": "Orang celaka itu adalah orang yang gila harta serta suka memamerkan dan membanggakan hartanya."
+  },
+  "104:3": {
+   "h": 482,
+   "t": "Orang itu mengira bahwa hartanya dapat mengekalkan hidupnya."
+  },
+  "104:4": {
+   "h": 482,
+   "t": "Wahai orang celaka, jangan beranggapan begitu. Orang celaka itu akan dicampakkan ke dalam neraka Huthamah."
+  },
+  "104:5": {
+   "h": 482,
+   "t": "Wahai Muhammad, apakah kamu tahu tentang neraka Huthamah itu?"
+  },
+  "104:6": {
+   "h": 482,
+   "t": "Neraka Huthamah adalah neraka Allah yang apinya menyala berkobar-kobar."
+  },
+  "104:7": {
+   "h": 482,
+   "t": "Apinya membakar orang celaka itu sampai menghanguskan jantungnya."
+  },
+  "104:8": {
+   "h": 483,
+   "t": "Pintu-pintu neraka Huthamah tertutup rapat."
+  },
+  "104:9": {
+   "h": 483,
+   "t": "Para penghuninya diborgol pada tiang-tiang panjang."
+  },
+  "105:1": {
+   "h": 483,
+   "t": "Wahai Muhammad, apakah engkau tidak memperhatikan, bagaimana Tuhanmu menghukum pasukan gajah?"
+  },
+  "105:2": {
+   "h": 483,
+   "t": "Bukankah Allah telah menghancurkan usaha keji pasukan gajah?"
+  },
+  "105:3": {
+   "h": 483,
+   "t": "Allah mengirimkan burung berbondong-bondong kepada pasukan gajah."
+  },
+  "105:4": {
+   "h": 483,
+   "t": "Burung-burung itu melempari pasukan gajah dengan batu cadas."
+  },
+  "105:5": {
+   "h": 483,
+   "t": "lalu Allah melumatkan mereka bagaikan daun yang dikunyah oleh hewan lalu dimuntahkan."
+  },
+  "106:1": {
+   "h": 483,
+   "t": "Kaum Quraisy dengan kebiasaan mereka."
+  },
+  "106:2": {
+   "h": 483,
+   "t": "Kebiasaan kaum Quraisy adalah melakukan perjalanan dagang pada musim dingin dan musim panas."
+  },
+  "106:3": {
+   "h": 483,
+   "t": "Kaum Quraisy seharusnya mengimani keesaan Allah, Tuhan yang menguasai Ka’bah."
+  },
+  "106:4": {
+   "h": 483,
+   "t": "Tuhan yang memberi makan kaum Quraisy, sehingga mereka selamat dari bahaya kelaparan dan menjadikan mereka aman dari rasa takut."
+  },
+  "107:1": {
+   "h": 483,
+   "t": "Wahai Muhammad, apakah engkau tahu tentang orang yang mengingkari hari perhitungan amal di akhirat?"
+  },
+  "107:2": {
+   "h": 483,
+   "t": "Mereka itu adalah orang-orang yang mencurangi hak anak yatim."
+  },
+  "107:3": {
+   "h": 483,
+   "t": "Mereka tidak mau mengajak orang lain untuk memberi makan orang miskin."
+  },
+  "107:4": {
+   "h": 483,
+   "t": "Celakalah orang-orang yang melakukan shalat,"
+  },
+  "107:5": {
+   "h": 483,
+   "t": "tetapi mereka mengabaikan syarat dan rukunnya,"
+  },
+  "107:6": {
+   "h": 483,
+   "t": "orang-orang yang melaksanakan shalat untuk mencari pujian orang lain,"
+  },
+  "107:7": {
+   "h": 483,
+   "t": "dan juga orang-orang yang tidak mau mendermakan hartanya untuk menolong orang lain."
+  },
+  "108:1": {
+   "h": 484,
+   "t": "Wahai Muhammad, Kami telah memberikan nikmat yang berlimpah kepadamu."
+  },
+  "108:2": {
+   "h": 484,
+   "t": "Karena itu, laksanakanlah shalat dan sembelihlah hewan kurban demi mencari ridha Tuhanmu."
+  },
+  "108:3": {
+   "h": 484,
+   "t": "Sungguh orang-orang yang memusuhi kamu pasti akan binasa."
+  },
+  "109:1": {
+   "h": 484,
+   "t": "Wahai Muhammad, katakanlah kepada kaum kafir: \"Wahai orang-orang kafir,"
+  },
+  "109:2": {
+   "h": 484,
+   "t": "aku tidak akan menyembah tuhan yang kalian sembah,"
+  },
+  "109:3": {
+   "h": 484,
+   "t": "kalian pun tidak menyembah Tuhan yang aku sembah,"
+  },
+  "109:4": {
+   "h": 484,
+   "t": "aku tidak akan mau menyembah dengan cara-cara kalian menyembah tuhan kalian,"
+  },
+  "109:5": {
+   "h": 484,
+   "t": "kalian pun tidak menyembah tuhan kalian dengan cara-cara aku menyembah Tuhanku,"
+  },
+  "109:6": {
+   "h": 484,
+   "t": "untuk kalian agama syirik kalian, dan untukku agama tauhidku.\""
+  },
+  "110:1": {
+   "h": 484,
+   "t": "Wahai Muhammad, ingatlah ketika datang pertolongan Allah dan kemenangan bagimu."
+  },
+  "110:2": {
+   "h": 484,
+   "t": "Engkau menyaksikan manusia masuk Islam berbondong-bondong."
+  },
+  "110:3": {
+   "h": 484,
+   "t": "Wahai Muhammad, karena itu bertasbihlah kamu untuk menyatakan syukur kepada Tuhanmu dan mohonlah ampun kepada-Nya. Tuhanmu sangat lapang dalam memberikan ampunan kepadamu."
+  },
+  "111:1": {
+   "h": 484,
+   "t": "Rugilah usaha Abu Lahab dan ia benar-benar rugi."
+  },
+  "111:2": {
+   "h": 485,
+   "t": "Harta dan semua usahanya benar-benar tidak berguna baginya."
+  },
+  "111:3": {
+   "h": 485,
+   "t": "Abu Lahab akan memasuki neraka yang apinya menyala berkobar-kobar,"
+  },
+  "111:4": {
+   "h": 485,
+   "t": "bersama istrinya, perempuan penebar fitnah."
+  },
+  "111:5": {
+   "h": 485,
+   "t": "Pada leher istrinya akan terkalung rantai besi neraka."
+  },
+  "112:1": {
+   "h": 485,
+   "t": "Wahai Muhammad, katakanlah: \"Allah adalah Tuhan Yang Esa."
+  },
+  "112:2": {
+   "h": 485,
+   "t": "Allah Maha Menjamin segala kebutuhan makhluk-Nya."
+  },
+  "112:3": {
+   "h": 485,
+   "t": "Allah tidak melahirkan dan tidak pula dilahirkan."
+  },
+  "112:4": {
+   "h": 485,
+   "t": "Tidak ada sesuatu pun yang menyamai Allah.\""
+  },
+  "113:1": {
+   "h": 485,
+   "t": "Wahai Muhammad, katakanlah: \"Aku berlindung kepada Tuhan yang menguasai waktu Shubuh"
+  },
+  "113:2": {
+   "h": 485,
+   "t": "dari sifat buruk setiap makhluk,"
+  },
+  "113:3": {
+   "h": 485,
+   "t": "dari sifat buruk malam yang gelap,"
+  },
+  "113:4": {
+   "h": 485,
+   "t": "dari kejahatan para ahli sihir,"
+  },
+  "113:5": {
+   "h": 485,
+   "t": "dan dari kejahatan pendengki yang melakukan kedengkiannya.\""
+  },
+  "114:1": {
+   "h": 485,
+   "t": "Wahai Muhammad, katakanlah: \"Aku berlindung kepada Tuhan yang menguasai manusia dan jin,"
+  },
+  "114:2": {
+   "h": 485,
+   "t": "raja manusia dan jin,"
+  },
+  "114:3": {
+   "h": 485,
+   "t": "sesembahan manusia dan jin,"
+  },
+  "114:4": {
+   "h": 485,
+   "t": "dari keburukan pembisik yang licik,"
+  },
+  "114:5": {
+   "h": 485,
+   "t": "yang membisikkan kejahatan ke dalam hati manusia,"
+  },
+  "114:6": {
+   "h": 485,
+   "t": "pembisik kejahatan dari golongan jin dan manusia.\""
+  }
+ }
+}
