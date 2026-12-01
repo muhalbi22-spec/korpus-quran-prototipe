@@ -594,7 +594,7 @@ footer p{margin:0 0 6px}
   <footer>
     <p>Peneliti: Muhammad Albie Fathurrahman. Purwarupa riset disertasi; anotasi berstatus draf dan belum divalidasi ahli.</p>
     <p>Teks Arab mengikuti riwayat Ḥafṣ ʿan ʿĀṣim dan disalin apa adanya, tanpa perubahan, dari <a href="https://tanzil.net/" target="_blank" rel="noopener">Tanzil Quran Text (Uthmani, Versi 1.1)</a>, Copyright © 2007–2026 Tanzil Project, lisensi Creative Commons Attribution 3.0. Penomoran ayat mengikuti mushaf standar Indonesia: basmalah dihitung ayat 1 pada Al-Fātiḥah dan tidak dinomori pada surah lain.</p>
-    <p>Sumber terjemahan: <a href="https://quran.kemenag.go.id/" target="_blank" rel="noopener">Qur’an Kemenag (LPMQ)</a> dan <a href="https://quran.nu.or.id/" target="_blank" rel="noopener">NU Online</a>. Ringkasan Tafsir Al-Mishbah karya M. Quraish Shihab dimuat sebagai contoh awal.</p>
+    <p>Sumber terjemahan: <a href="https://quran.kemenag.go.id/" target="_blank" rel="noopener">Qur’an Kemenag (LPMQ)</a> , <a href="https://quran.nu.or.id/" target="_blank" rel="noopener">NU Online</a>, dan <a href="https://quran.muhammadiyah.or.id/" target="_blank" rel="noopener">QuranMu Digital (Muhammadiyah)</a>. Ringkasan Tafsir Al-Mishbah karya M. Quraish Shihab dimuat sebagai contoh awal.</p>
   </footer>
 </div>
 
@@ -3662,6 +3662,154 @@ const NU={
 };
 // Ayat yang sengaja belum diisi karena sumbernya belum terbaca utuh.
 const NU_TERTUNDA={};
+// MULAI MUHAMMADIYAH: dibuat tools/pasang-muhammadiyah.js dari data/sumber/quranmu-terjemahan-id.json; jangan disunting manual.
+const MUHAMMADIYAH_SUMBER={nama:"QuranMu Digital (quran.muhammadiyah.or.id)",url:"https://quran.muhammadiyah.or.id/",diakses:"1 Desember 2026"};
+const MUHAMMADIYAH={
+ '0:1':"Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+ '0:2':"Segala puji bagi Allah, Tuhan semesta alam",
+ '0:3':"Yang Maha Pengasih lagi Maha Penyayang,",
+ '0:4':"Pemilik hari Pembalasan.",
+ '0:5':"Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan.",
+ '0:6':"Bimbinglah kami ke jalan yang lurus,",
+ '0:7':"(yaitu) jalan orang-orang yang telah Engkau beri nikmat, bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) orang-orang yang sesat.",
+ '1:1':"Alif Lām Mīm.",
+ '1:2':"Kitab (Al-Qur’an) ini tidak ada keraguan di dalamnya; (ia merupakan) petunjuk bagi orang-orang yang bertakwa,",
+ '1:3':"(yaitu) orang-orang yang beriman pada yang gaib, menegakkan salat, dan menginfakkan sebagian rezeki yang Kami anugerahkan kepada mereka,",
+ '1:4':"dan mereka yang beriman pada (Al-Qur’an) yang diturunkan kepadamu (Nabi Muhammad) dan (kitab-kitab suci) yang telah diturunkan sebelum engkau dan mereka yakin akan adanya akhirat.",
+ '1:5':"Merekalah yang mendapat petunjuk dari Tuhannya dan mereka itulah orang-orang yang beruntung.",
+ '1:6':"Sesungguhnya orang-orang yang kufur itu sama saja bagi mereka, apakah engkau (Nabi Muhammad) beri peringatan atau tidak engkau beri peringatan, mereka tidak akan beriman.",
+ '2:1':"Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan manusia,",
+ '2:2':"raja manusia,",
+ '2:3':"sembahan manusia",
+ '2:4':"dari kejahatan (setan) pembisik yang bersembunyi",
+ '2:5':"yang membisikkan (kejahatan) ke dalam dada manusia,",
+ '2:6':"dari (golongan) jin dan manusia.”",
+ '3:1':"Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan!",
+ '3:2':"Dia menciptakan manusia dari segumpal darah.",
+ '3:3':"Bacalah! Tuhanmulah Yang Maha Mulia,",
+ '3:4':"yang mengajar (manusia) dengan pena.",
+ '3:5':"Dia mengajarkan manusia apa yang tidak diketahuinya.",
+ '3:6':"Sekali-kali tidak! Sesungguhnya manusia itu benar-benar melampaui batas",
+ '3:7':"ketika melihat dirinya serba berkecukupan.",
+ '3:8':"Sesungguhnya hanya kepada Tuhanmulah tempat kembali(-mu).",
+ '3:9':"Tahukah kamu tentang orang yang melarang",
+ '3:10':"seorang hamba ketika dia melaksanakan salat?",
+ '3:11':"Bagaimana pendapatmu kalau terbukti dia berada di dalam kebenaran",
+ '3:12':"atau dia menyuruh bertakwa (kepada Allah)?",
+ '3:13':"Bagaimana pendapatmu kalau dia mendustakan (kebenaran) dan berpaling (dari keimanan)?",
+ '3:14':"Tidakkah dia mengetahui bahwa sesungguhnya Allah melihat (segala perbuatannya)?",
+ '3:15':"Sekali-kali tidak! Sungguh, jika dia tidak berhenti (berbuat demikian), niscaya Kami tarik ubun-ubunnya (ke dalam neraka),",
+ '3:16':"(yaitu) ubun-ubun orang yang mendustakan (kebenaran) dan durhaka.",
+ '3:17':"Biarlah dia memanggil golongannya (untuk menolongnya).",
+ '3:18':"Kelak Kami akan memanggil (Malaikat) Zabaniah (penyiksa orang-orang yang berdosa).",
+ '3:19':"Sekali-kali tidak! Janganlah patuh kepadanya, (tetapi) sujud dan mendekatlah (kepada Allah).",
+ '4:1':"Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh)",
+ '4:2':"dari kejahatan (makhluk yang) Dia ciptakan,",
+ '4:3':"dari kejahatan malam apabila telah gelap gulita,",
+ '4:4':"dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya),",
+ '4:5':"dan dari kejahatan orang yang dengki apabila dia dengki.”",
+ '5:1':"Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa.",
+ '5:2':"Allah tempat meminta segala sesuatu.",
+ '5:3':"Dia tidak beranak dan tidak pula diperanakkan",
+ '5:4':"serta tidak ada sesuatu pun yang setara dengan-Nya.”",
+ '6:1':"Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia.",
+ '6:2':"Tidaklah berguna baginya hartanya dan apa yang dia usahakan.",
+ '6:3':"Kelak dia akan memasuki api yang bergejolak (neraka),",
+ '6:4':"(begitu pula) istrinya, pembawa kayu bakar (penyebar fitnah).",
+ '6:5':"Di lehernya ada tali dari sabut yang dipintal.",
+ '7:1':"Apabila telah datang pertolongan Allah dan kemenangan",
+ '7:2':"dan engkau melihat manusia berbondong-bondong masuk agama Allah,",
+ '7:3':"bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya. Sesungguhnya Dia Maha Penerima tobat.",
+ '8:1':"Sesungguhnya Kami telah memberimu (Nabi Muhammad) nikmat yang banyak.",
+ '8:2':"Maka, laksanakanlah salat karena Tuhanmu dan berkurbanlah!",
+ '8:3':"Sesungguhnya orang yang membencimu, dialah yang terputus (dari rahmat Allah).",
+ '9:1':"Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,",
+ '9:2':"aku tidak akan menyembah apa yang kamu sembah.",
+ '9:3':"Kamu juga bukan penyembah apa yang aku sembah.",
+ '9:4':"Aku juga tidak pernah menjadi penyembah apa yang kamu sembah.",
+ '9:5':"Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
+ '9:6':"Untukmu agamamu dan untukku agamaku.”",
+ '10:1':"Tahukah kamu (orang) yang mendustakan agama?",
+ '10:2':"Itulah orang yang menghardik anak yatim",
+ '10:3':"dan tidak menganjurkan untuk memberi makan orang miskin.",
+ '10:4':"Celakalah orang-orang yang melaksanakan salat,",
+ '10:5':"(yaitu) yang lalai terhadap salatnya,",
+ '10:6':"yang berbuat riya,",
+ '10:7':"dan enggan (memberi) bantuan.",
+ '11:1':"Disebabkan oleh kebiasaan orang-orang Quraisy,",
+ '11:2':"(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas (sehingga mendapatkan banyak keuntungan),",
+ '11:3':"maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka‘bah)",
+ '11:4':"yang telah memberi mereka makanan untuk menghilangkan lapar dan mengamankan mereka dari rasa takut.",
+ '12:1':"Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?",
+ '12:2':"Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?",
+ '12:3':"Dia mengirimkan kepada mereka burung yang berbondong-bondong",
+ '12:4':"yang melempari mereka dengan batu dari tanah liat yang dibakar,",
+ '12:5':"sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).",
+ '13:1':"Celakalah setiap pengumpat lagi pencela",
+ '13:2':"yang mengumpulkan harta dan menghitung-hitungnya.",
+ '13:3':"Dia (manusia) mengira bahwa hartanya dapat mengekalkannya.",
+ '13:4':"Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah.",
+ '13:5':"Tahukah kamu apakah (neraka) Hutamah?",
+ '13:6':"(Ia adalah) api (azab) Allah yang dinyalakan",
+ '13:7':"yang (membakar) naik sampai ke hati.",
+ '13:8':"Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka,",
+ '13:9':"(sedangkan mereka) diikat pada tiang-tiang yang panjang.",
+ '14:1':"Demi masa,",
+ '14:2':"sesungguhnya manusia benar-benar berada dalam kerugian,",
+ '14:3':"kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
+ '15:1':"Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu",
+ '15:2':"sampai kamu masuk ke dalam kubur.",
+ '15:3':"Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu).",
+ '15:4':"Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya).",
+ '15:5':"Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).",
+ '15:6':"Pasti kamu benar-benar akan melihat (neraka) Jahim.",
+ '15:7':"Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin.",
+ '15:8':"Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).",
+ '16:1':"Al-Qāri‘ah (hari Kiamat yang menggetarkan).",
+ '16:2':"Apakah al-Qāri‘ah itu?",
+ '16:3':"Tahukah kamu apakah al-Qāri‘ah itu?",
+ '16:4':"Pada hari itu manusia seperti laron yang beterbangan",
+ '16:5':"dan gunung-gunung seperti bulu yang berhamburan.",
+ '16:6':"Siapa yang berat timbangan (kebaikan)-nya,",
+ '16:7':"dia berada dalam kehidupan yang menyenangkan.",
+ '16:8':"Adapun orang yang ringan timbangan (kebaikan)-nya,",
+ '16:9':"tempat kembalinya adalah (neraka) Hawiyah.",
+ '16:10':"Tahukah kamu apakah (neraka Hawiyah) itu?",
+ '16:11':"(Ia adalah) api yang sangat panas.",
+ '17:1':"Demi kuda-kuda perang yang berlari kencang terengah-engah,",
+ '17:2':"yang memercikkan bunga api (dengan entakan kakinya),",
+ '17:3':"yang menyerang (dengan tiba-tiba) pada waktu pagi",
+ '17:4':"sehingga menerbangkan debu,",
+ '17:5':"lalu menyerbu ke tengah-tengah kumpulan musuh,",
+ '17:6':"sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya.",
+ '17:7':"Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya).",
+ '17:8':"Sesungguhnya cintanya pada harta benar-benar berlebihan.",
+ '17:9':"Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur",
+ '17:10':"dan ditampakkan apa yang tersimpan di dalam dada?",
+ '17:11':"Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka.",
+ '18:1':"Apabila bumi diguncangkan dengan guncangan yang dahsyat,",
+ '18:2':"bumi mengeluarkan isi perutnya,",
+ '18:3':"dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”",
+ '18:4':"Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)",
+ '18:5':"karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.",
+ '18:6':"Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka.",
+ '18:7':"Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya.",
+ '18:8':"Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya.",
+ '19:1':"Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada Lailatulqadar.",
+ '19:2':"Tahukah kamu apakah Lailatulqadar itu?",
+ '19:3':"Lailatulqadar itu lebih baik daripada seribu bulan.",
+ '19:4':"Pada malam itu turun para malaikat dan Rūḥ (Jibril) dengan izin Tuhannya untuk mengatur semua urusan.",
+ '19:5':"Sejahteralah (malam) itu sampai terbit fajar.",
+ '20:1':"Orang-orang yang kufur dari golongan Ahlulkitab dan orang-orang musyrik tidak akan meninggalkan (kekufuran mereka) sampai datang kepada mereka bukti yang nyata,",
+ '20:2':"(yaitu) seorang Rasul dari Allah (Nabi Muhammad) yang membacakan lembaran-lembaran suci (Al-Qur’an)",
+ '20:3':"yang di dalamnya terdapat (isi) kitab-kitab yang lurus (benar).",
+ '20:4':"Tidaklah terpecah-belah orang-orang Ahlulkitab, melainkan setelah datang kepada mereka bukti yang nyata.",
+ '20:5':"Mereka tidak diperintah, kecuali untuk menyembah Allah dengan mengikhlaskan ketaatan kepada-Nya lagi hanif (istikamah), melaksanakan salat, dan menunaikan zakat. Itulah agama yang lurus (benar).",
+ '20:6':"Sesungguhnya orang-orang yang kufur dari golongan Ahlulkitab dan orang-orang musyrik (akan masuk) neraka Jahanam. Mereka kekal di dalamnya. Mereka itulah seburuk-buruk makhluk.",
+ '20:7':"Sesungguhnya orang-orang yang beriman dan mengerjakan kebajikan, mereka itulah sebaik-baik makhluk.",
+ '20:8':"Balasan mereka di sisi Tuhannya adalah surga ‘Adn yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Allah rida terhadap mereka dan mereka pun rida kepada-Nya. Itu adalah (balasan) bagi orang yang takut kepada Tuhannya.",
+};
+// SELESAI MUHAMMADIYAH
 // Ringkasan Tafsir Al-Mishbah (contoh awal). Disusun dengan kata-kata sendiri, bukan kutipan utuh.
 // Kutipan langsung hanya terjemahan pembuka tafsir yang pendek. Tidak dimasukkan ke corpus.json (tidak diproses AI).
 const TAFSIR_SUMBER={penulis:'M. Quraish Shihab',kitab:'Tafsir Al-Mishbah',media:'aplikasi Al-Mishbah, Pusat Studi Al-Qur’an',diakses:'22 Oktober 2026'};
@@ -3709,6 +3857,25 @@ function tafsirBlock(v){
 // Padanan istilah dalam terjemahan Kemenag (potongan persis dari teks Kemenag ayat terkait), dipakai Lab label.
 const KEMENAG_PADANAN={rhm:'Yang Maha Pengasih lagi Maha Penyayang',dyn:'hari Pembalasan',tqw:'orang-orang yang bertakwa',kfr:'orang-orang yang kufur',wsws:'(setan) pembisik yang bersembunyi'};
 const normTeks=t=>String(t).replace(/\[\[\d+\]\]/g,'').replace(/\s+/g,' ').trim();
+// Tanda kesamaan sebuah terjemahan dengan teks Kemenag pada ayat yang sama (dipakai NU Online dan QuranMu).
+function tandaKemenag(t,v){
+  const k=kemenagOf(v);if(!k)return '';
+  const rapat=x=>normTeks(x).replace(/\s+/g,'').toLowerCase();
+  return normTeks(t)===normTeks(k.teks)?'<span class="badge" style="margin-left:6px">identik dengan Kemenag</span>':
+    rapat(t)===rapat(k.teks)?'<span class="badge plan" style="margin-left:6px" title="Kata-katanya sama; perbedaannya hanya pada spasi atau huruf kapital.">beda ejaan dari Kemenag</span>':
+    '<span class="badge warn" style="margin-left:6px" title="Teksnya tidak sama persis dengan Kemenag di korpus ini; bandingkan di tab Terjemahan paralel.">berbeda dari Kemenag</span>';
+}
+const muOf=v=>MUHAMMADIYAH[`${v.si}:${v.n}`]||null;
+function muHtml(v){
+  const t=muOf(v);
+  return t?esc(t)+tandaKemenag(t,v):'<div class="slot">Belum dimuat untuk ayat ini.</div>';
+}
+// Baris ringkas untuk daftar hasil (pencarian dan chat): QuranMu ditampilkan hanya bila teksnya tidak sama persis dengan Kemenag.
+function muRingkas(v){
+  const t=v&&muOf(v);if(!t)return '';
+  const k=kemenagOf(v);
+  return k&&normTeks(t)===normTeks(k.teks)?' <span class="muted">(sama dengan QuranMu Muhammadiyah)</span>':`<br><span class="muted">QuranMu (Muhammadiyah): ${esc(t)}</span>`;
+}
 function nuHtml(v){
   const t=NU[`${v.si}:${v.n}`];
   if(!t)return `<div class="slot">${esc(NU_TERTUNDA[`${v.si}:${v.n}`]||'Belum dimuat untuk ayat ini.')}</div>`;
@@ -3794,6 +3961,7 @@ function provBadge(k,v){
     teks:['src','Teks Arab','Tanzil Uthmani','Teks Uthmani Tanzil (CC BY 3.0), riwayat Ḥafṣ ʿan ʿĀṣim'],
     kemenag:['src','Terjemahan','Kemenag',K.nama+(K.diakses?', diakses '+K.diakses:'')],
     nu:['src','Terjemahan','NU Online',NU_SUMBER.nama+', diakses '+NU_SUMBER.diakses],
+    mu:['src','Terjemahan','QuranMu (Muhammadiyah)',MUHAMMADIYAH_SUMBER.nama+', diakses '+MUHAMMADIYAH_SUMBER.diakses+'; situs tidak mencantumkan sumber terjemahan, teksnya identik dengan Kemenag edisi daring'],
     kerja:['draf','Terjemahan kerja peneliti','draf','Terjemahan kerja peneliti: draf, bukan rujukan'],
     tafsir:['src','Tafsir',TAFSIR_SUMBER.kitab+' (contoh awal)',TAFSIR_SUMBER.penulis+', '+TAFSIR_SUMBER.kitab+', '+TAFSIR_SUMBER.media+', diakses '+TAFSIR_SUMBER.diakses],
     irab:['draf','Anotasi i‘rāb','draf, belum divalidasi ahli','Anotasi i‘rāb per kata berstatus draf kerja dan belum divalidasi ahli'],
@@ -3908,13 +4076,13 @@ function bacaInti(){
   const v=cur(),w=v.words[state.w];
   return ayatChips()+legend()+
    `<div class="baca-grid"><div class="baca-main"><div class="reader"><div class="row">${v.words.map(wordBtn).join('')}<span class="ayah-end" aria-hidden="true">﴿${arabNum(v.n)}﴾</span></div>
-    ${(k=>k?`<p class="terj"><strong>QS ${v.sn}:${v.n}.</strong> ${selarasHtml(v,state.w)||kemenagHtml(k)} <span class="muted">(Terjemahan Kemenag)</span></p>${kemenagNotes(k)}<p class="note" style="margin:8px 6px 0">Terjemahan kerja peneliti (draf): ${esc(v.tr)}</p>`:`<p class="terj"><strong>QS ${v.sn}:${v.n}.</strong> ${esc(v.tr)} <span class="muted">(terjemahan kerja prototipe)</span></p>`)(kemenagOf(v))}</div>`+tafsirBlock(v)+'</div>'+detail(v,w)+'</div>';
+    ${(k=>k?`<p class="terj"><strong>QS ${v.sn}:${v.n}.</strong> ${selarasHtml(v,state.w)||kemenagHtml(k)} <span class="muted">(Terjemahan Kemenag)</span></p>${kemenagNotes(k)}${muOf(v)?`<p class="note" style="margin:8px 6px 0">Terjemahan QuranMu (Muhammadiyah): ${muHtml(v)}</p>`:''}<p class="note" style="margin:8px 6px 0">Terjemahan kerja peneliti (draf): ${esc(v.tr)}</p>`:`<p class="terj"><strong>QS ${v.sn}:${v.n}.</strong> ${esc(v.tr)} <span class="muted">(terjemahan kerja prototipe)</span></p>`)(kemenagOf(v))}</div>`+tafsirBlock(v)+'</div>'+detail(v,w)+'</div>';
 }
 
 // Pembungkus tampilan: menambahkan lencana sumber per lapisan di atas kolom baca.
 function baca(){
   const v=cur();
-  return bacaInti().replace('<div class="baca-main">',()=>'<div class="baca-main">'+provStrip(['teks',kemenagOf(v)?'kemenag':null,'kerja',TAFSIR_MISBAH[`${v.si}:${v.n}`]?'tafsir':null],v));
+  return bacaInti().replace('<div class="baca-main">',()=>'<div class="baca-main">'+provStrip(['teks',kemenagOf(v)?'kemenag':null,muOf(v)?'mu':null,'kerja',TAFSIR_MISBAH[`${v.si}:${v.n}`]?'tafsir':null],v));
 }
 
 /* ---------- Tab: Treebank ---------- */
@@ -4435,10 +4603,11 @@ document.addEventListener('wheel',function(e){
 
 /* ---------- Tab: Paralel ---------- */
 function para(){
-  return surahChips()+provStrip(['teks','kemenag','nu','kerja'],SURAHS[state.s].verses[0])+`<p class="note">Terjemahan Kemenag dikutip apa adanya dari <a href="${KEMENAG_SUMBER.url}" target="_blank" rel="noopener">${esc(KEMENAG_SUMBER.nama)}</a>, diakses ${KEMENAG_SUMBER.diakses}, untuk Al-Fātiḥah, Al-Baqarah 1–6, Al-‘Alaq, dan An-Nās. Untuk Al-Qadr sampai Al-Falaq, teksnya dikutip dari ${esc(KEMENAG_SUMBER_JUZAMMA.nama)}, yang menulis transliterasi nama tanpa diakritik (mis. Ruh, Al-Qari‘ah). Terjemahan NU Online dikutip dari <a href="${NU_SUMBER.url}" target="_blank" rel="noopener">${esc(NU_SUMBER.nama)}</a>, diakses ${NU_SUMBER.diakses}. Setiap ayat diberi penanda otomatis: identik, beda ejaan, atau berbeda dari Kemenag. Terjemahan kerja peneliti adalah draf, bukan rujukan.</p>`+
+  return surahChips()+provStrip(['teks','kemenag','nu','mu','kerja'],SURAHS[state.s].verses[0])+`<p class="note">Terjemahan Kemenag dikutip apa adanya dari <a href="${KEMENAG_SUMBER.url}" target="_blank" rel="noopener">${esc(KEMENAG_SUMBER.nama)}</a>, diakses ${KEMENAG_SUMBER.diakses}, untuk Al-Fātiḥah, Al-Baqarah 1–6, Al-‘Alaq, dan An-Nās. Untuk Al-Qadr sampai Al-Falaq, teksnya dikutip dari ${esc(KEMENAG_SUMBER_JUZAMMA.nama)}, yang menulis transliterasi nama tanpa diakritik (mis. Ruh, Al-Qari‘ah). Terjemahan NU Online dikutip dari <a href="${NU_SUMBER.url}" target="_blank" rel="noopener">${esc(NU_SUMBER.nama)}</a>, diakses ${NU_SUMBER.diakses}. Terjemahan QuranMu Digital dikutip apa adanya dari <a href="${MUHAMMADIYAH_SUMBER.url}" target="_blank" rel="noopener">${esc(MUHAMMADIYAH_SUMBER.nama)}</a>, platform Al-Qur’an Muhammadiyah, diakses ${MUHAMMADIYAH_SUMBER.diakses}; situs itu tidak mencantumkan sumber terjemahannya, dan teksnya identik dengan terjemahan Kemenag edisi daring. Setiap ayat diberi penanda otomatis: identik, beda ejaan, atau berbeda dari Kemenag. Terjemahan kerja peneliti adalah draf, bukan rujukan.</p>`+
    SURAHS[state.s].verses.map(v=>`<section class="pblock"><div class="parab" lang="ar">${v.ar} <span class="ayah-end" aria-hidden="true">﴿${arabNum(v.n)}﴾</span></div>
      <div class="trow"><div class="lab">Terjemahan resmi Kemenag</div><div>${kemenagOf(v)?kemenagHtml(kemenagOf(v))+kemenagNotes(kemenagOf(v)):'<div class="slot">Belum dimuat untuk ayat ini.</div>'}</div></div>
      <div class="trow"><div class="lab">Terjemahan NU Online</div><div>${nuHtml(v)}</div></div>
+     <div class="trow"><div class="lab">Terjemahan QuranMu (Muhammadiyah)</div><div>${muHtml(v)}</div></div>
      <div class="trow"><div class="lab">Terjemahan kerja peneliti (draf)</div><div>${esc(v.tr)}</div></div>
      <div class="trow"><div class="lab">Terjemahan penerbit</div><div class="slot">Belum dimuat. Diisi setelah kerja sama data.</div></div></section>`).join('');
 }
@@ -4501,7 +4670,7 @@ function runSearch(raw){
       }
       if(f.length)words.push({s:v.si,sn:v.sn,v:v.n,i,w,f,snip});
     });
-    const kk=kemenagOf(v);if(ar?has(v.ar):(has(v.tr)||(kk&&has(kk.teks.replace(/\[\[\d+\]\]/g,'')))))ayat.push(v);
+    const kk=kemenagOf(v),mu=muOf(v);if(ar?has(v.ar):(has(v.tr)||(kk&&has(kk.teks.replace(/\[\[\d+\]\]/g,'')))||(mu&&has(mu))))ayat.push(v);
   });
   if(!ar){
     DIS.forEach(d=>{
@@ -4544,7 +4713,7 @@ function semRow(h){
   if(p[0]==='v'){
     const si=+p[1],vn=+p[2],v=SURAHS[si]&&SURAHS[si].verses[vn-1];
     if(!v)return '';
-    return `<button class="hit ay" data-goto="${si}:${vn}:0"><span class="hv">QS ${v.sn}:${v.n}</span><span class="hmain">${kemenagOf(v)?esc(normTeks(kemenagOf(v).teks))+' <span class="muted">(Kemenag)</span>':esc(v.tr)}${sk}</span><span class="har" lang="ar">${v.ar}</span></button>`;
+    return `<button class="hit ay" data-goto="${si}:${vn}:0"><span class="hv">QS ${v.sn}:${v.n}</span><span class="hmain">${kemenagOf(v)?esc(normTeks(kemenagOf(v).teks))+' <span class="muted">(Kemenag)</span>':esc(v.tr)}${muRingkas(v)}${sk}</span><span class="har" lang="ar">${v.ar}</span></button>`;
   }
   if(p[0]==='d'){
     const d=DIS.find(x=>x.id===p[1]);
@@ -4606,8 +4775,8 @@ const CHAT_SAPA='Halo! Saya asisten korpus ini. Tanyakan sebuah topik, lalu saya
 const chatAwal=()=>[{r:'bot',t:CHAT_SAPA,sapaan:true}];
 state.chat={msgs:chatAwal(),busy:false,draft:''};
 function chatRow(a){
-  const p=String(a.id).split(':'),si=+p[1],vn=+p[2];
-  return `<button class="hit ay" data-goto="${si}:${vn}:0"><span class="hv">${esc(a.ref)}</span><span class="hmain">${esc(a.kemenag)} <span class="muted">(Kemenag)</span>${a.kerja?`<br><span class="muted">Terjemahan kerja: ${esc(a.kerja)}</span>`:''}</span><span class="har" lang="ar">${esc(a.arab)}</span></button>`;
+  const p=String(a.id).split(':'),si=+p[1],vn=+p[2],v=SURAHS[si]&&SURAHS[si].verses[vn-1];
+  return `<button class="hit ay" data-goto="${si}:${vn}:0"><span class="hv">${esc(a.ref)}</span><span class="hmain">${esc(a.kemenag)} <span class="muted">(Kemenag)</span>${muRingkas(v)}${a.kerja?`<br><span class="muted">Terjemahan kerja: ${esc(a.kerja)}</span>`:''}</span><span class="har" lang="ar">${esc(a.arab)}</span></button>`;
 }
 function chatBubble(m){
   if(m.r==='user')return `<div class="cm cm-u"><div class="cb">${esc(m.t)}</div></div>`;
@@ -4841,7 +5010,7 @@ function pedoman(){
     <tr><td>Anotasi i‘rāb per kata</td><td>Tersedia untuk seluruh kata, berstatus draf kerja.</td></tr>
     <tr><td>Treebank sintaksis</td><td>Tersedia pada tingkat kata untuk ${VERSES.length} ayat, berstatus draf kerja.</td></tr>
     <tr><td>Kamus akar kata</td><td>${nRoots} entri dengan jumlah kemunculan, tautan ke setiap bentuknya, dan konkordansi ayat. Pencarian menerima tulisan Latin (r-ḥ-m, rhm) maupun Arab (رحم).</td></tr>
-    <tr><td>Terjemahan paralel</td><td>Terjemahan Kemenag untuk seluruh ayat purwarupa (Al-Qadr sampai Al-Falaq dari Juz ‘Amma Isyarat Metode Tilawah, LPMQ 2023); NU Online untuk seluruh ayat purwarupa (dengan penanda kesamaan teks per ayat), serta terjemahan kerja peneliti. Kolom penerbit menunggu izin data.</td></tr>
+    <tr><td>Terjemahan paralel</td><td>Terjemahan Kemenag untuk seluruh ayat purwarupa (Al-Qadr sampai Al-Falaq dari Juz ‘Amma Isyarat Metode Tilawah, LPMQ 2023); NU Online dan QuranMu Digital (Muhammadiyah) untuk seluruh ayat purwarupa (dengan penanda kesamaan teks per ayat), serta terjemahan kerja peneliti. Kolom penerbit menunggu izin data.</td></tr>
     <tr><td>Makna kontekstual</td><td>${DIS.length} contoh entri dan satu templat. Rujukan Tafsir Al-Mishbah sudah diisi untuk entri ar-raḥmān ar-raḥīm dan ad-dīn; entri lain belum.</td></tr>
     <tr><td>Peta sisipan</td><td>Terjemahan Kemenag untuk ${VERSES.filter(v=>SELARAS[`${v.si}:${v.n}`]).length} ayat diselaraskan dengan kata Arab; ${sisStat(VERSES).sisipan} sisipan dalam kurung terdeteksi otomatis dan diklasifikasi (draf peneliti).</td></tr>
     <tr><td>Ringkasan tafsir</td><td>Ringkasan Tafsir Al-Mishbah untuk Al-Fātiḥah 1–7 sebagai contoh awal, bukan teks utuh, dan tidak diproses AI.</td></tr>
@@ -4883,7 +5052,8 @@ function pedoman(){
    <h3>Keterbatasan</h3>
    <ul class="plain">
     <li>Seluruh anotasi adalah draf kerja dan belum divalidasi ahli nahwu-sharaf maupun ahli tafsir.</li>
-    <li>Terjemahan Kemenag dan NU Online sudah dimuat untuk seluruh ayat purwarupa, dikutip apa adanya dengan atribusi. Terjemahan Kemenag untuk Al-Qadr sampai Al-Falaq dikutip dari Juz ‘Amma Isyarat Metode Tilawah (LPMQ, 2023), dengan nomor catatan kaki mengikuti buku itu. Izin pemakaian formal untuk korpus penuh tetap perlu diurus dengan LPMQ. Terjemahan Kemenag beserta catatan kakinya sudah dimasukkan ke pencarian makna (AI); terjemahan NU Online tidak dimasukkan terpisah. Terjemahan penerbit belum dimuat.</li>
+    <li>Terjemahan Kemenag dan NU Online sudah dimuat untuk seluruh ayat purwarupa, dikutip apa adanya dengan atribusi. Terjemahan Kemenag untuk Al-Qadr sampai Al-Falaq dikutip dari Juz ‘Amma Isyarat Metode Tilawah (LPMQ, 2023), dengan nomor catatan kaki mengikuti buku itu. Izin pemakaian formal untuk korpus penuh tetap perlu diurus dengan LPMQ. Terjemahan Kemenag beserta catatan kakinya sudah dimasukkan ke pencarian makna (AI); terjemahan NU Online tidak dimasukkan terpisah.</li>
+    <li>Terjemahan QuranMu Digital (quran.muhammadiyah.or.id, platform Muhammadiyah) dimuat untuk seluruh 143 ayat purwarupa, disalin apa adanya oleh skrip <code>tools/pasang-muhammadiyah.js</code> (diakses 1 Desember 2026). Situs itu tidak mencantumkan sumber terjemahannya. Pada pemeriksaan kami, teksnya identik dengan terjemahan Kemenag edisi daring di seluruh 143 ayat (5 ayat hanya berbeda ejaan dari teks Kemenag buku Juz ‘Amma 2023 yang dikutip korpus ini). Jadi lapisan ini <strong>bukan terjemahan tersendiri karya Majelis Tarjih</strong>. Terjemahan penerbit belum dimuat.</li>
     <li>Ringkasan Tafsir Al-Mishbah hanyalah contoh awal untuk Al-Fātiḥah, disusun dengan kata-kata sendiri. Pemuatan tafsir dalam korpus ke depan akan dilakukan melalui izin kerja sama langsung dengan Pusat Studi Al-Qur’an.</li>
     <li>Rujukan kitab tafsir pada lapisan makna kontekstual belum diisi.</li>
     <li>Cakupan baru dua surah pendek dan enam ayat awal Al-Baqarah, sebagai bukti rancangan dan bukan korpus lengkap.</li>
