@@ -19,4 +19,5 @@ Aturan wajib:
 - Bila jenis sisipan tidak jelas, pakai "belum", jangan menebak.
 - Catatan pergeseran ditulis deskriptif (apa yang berubah), bukan menilai benar-salah terjemahan.
 - Terjemahan A. Hassan (Al-Furqan) disimpan di data/sumber/hassan-alfurqan-terjemahan.json (transkripsi dari pindaian, dengan nomor halaman buku) dan dipasang ke blok HASSAN hanya lewat `node tools/pasang-hassan.js`; periksa dengan `--cek`. Ayat baru ditranskripsikan dari gambar halaman, bukan dari lapisan OCR, lalu dibandingkan dengan OCR; catat pemetaan nomor ayat yang berbeda dari Tanzil di kolom pemetaan.
+- Tarjamah Tafsiriyah (Muhammad Thalib) disimpan di data/sumber/thalib-tarjamah-tafsiriyah.json dan dipasang ke blok THALIB hanya lewat `node tools/pasang-thalib.js` (periksa dengan `--cek`), dengan cara transkripsi yang sama seperti A. Hassan.
 - Hasil adalah draf untuk validator-data dan ahli.
