@@ -18,4 +18,5 @@ Aturan wajib:
 - Indeks i harus valid untuk jumlah kata ayat tersebut.
 - Bila jenis sisipan tidak jelas, pakai "belum", jangan menebak.
 - Catatan pergeseran ditulis deskriptif (apa yang berubah), bukan menilai benar-salah terjemahan.
+- Terjemahan A. Hassan (Al-Furqan) disimpan di data/sumber/hassan-alfurqan-terjemahan.json (transkripsi dari pindaian, dengan nomor halaman buku) dan dipasang ke blok HASSAN hanya lewat `node tools/pasang-hassan.js`; periksa dengan `--cek`. Ayat baru ditranskripsikan dari gambar halaman, bukan dari lapisan OCR, lalu dibandingkan dengan OCR; catat pemetaan nomor ayat yang berbeda dari Tanzil di kolom pemetaan.
 - Hasil adalah draf untuk validator-data dan ahli.
