@@ -1,27 +1,27 @@
-# Graph Report - korpus-quran-prototipe  (2026-11-12)
+# Graph Report - korpus-quran-prototipe  (2026-12-02)
 
 ## Corpus Check
-- 60 files · ~215,525 words
+- 68 files · ~229,072 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .jsonc 1)
 
 ## Summary
-- 443 nodes · 642 edges · 49 communities (32 shown, 17 thin omitted)
+- 489 nodes · 696 edges · 52 communities (34 shown, 18 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 27 edges (avg confidence: 0.9)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `cbd05098`
+- Built from commit: `ece51485`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Tab UI dan event
-- Peta sisipan dan graf akar
+- V_FATIHAH verses
 - 3. Brief desain untuk situs kita
 - Worker AI Cloudflare
 - Kamus dan pencarian akar
-- Findings
+- buat-corpus.js
 - esc
 - pulihkan-tanzil.js
 - Findings
@@ -54,6 +54,8 @@
 - tinjauan-21-surah/README.md
 - simpan-dan-cadangkan.sh
 - cek-sebelum-tayang.sh
+- pasang-muhammadiyah.js
+- pencari-pendanaan.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `esc()` - 33 edges
@@ -68,16 +70,16 @@
 10. `Findings` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Clean / positive` --references--> `q()`  [INFERRED]
-  docs/audit-2026-11/security.md → tools/pulihkan-tanzil.js
-- `Fix in the repo vs. configure in the Cloudflare dashboard` --references--> `json()`  [INFERRED]
-  docs/audit-2026-11/security.md → worker.js
-- `Medium` --references--> `json()`  [INFERRED]
-  docs/audit-2026-11/security.md → worker.js
-- `P2-5 Semantic search cold start (~20 s) and public quota use` --references--> `ambilIndeks()`  [INFERRED]
-  docs/audit-2026-11/data.md → worker.js
 - `HIGH` --references--> `ambilIndeks()`  [INFERRED]
   docs/audit-2026-11/qa.md → worker.js
+- `P2-3 Data and code not separated` --references--> `fetch()`  [INFERRED]
+  docs/audit-2026-11/data.md → worker.js
+- `What passed` --references--> `fetch()`  [INFERRED]
+  docs/audit-2026-11/qa.md → worker.js
+- `P1` --references--> `status()`  [INFERRED]
+  docs/audit-2026-11/academic.md → worker.js
+- `Clean / positive` --references--> `q()`  [INFERRED]
+  docs/audit-2026-11/security.md → tools/pulihkan-tanzil.js
 
 ## Import Cycles
 - None detected.
@@ -87,43 +89,43 @@
 - **Tab renderers dispatched by renderView** — index_renderview, index_baca, index_tree, index_akar, index_para, index_sisipan, index_makna, index_graf, index_cari, index_lab, index_ai, index_pedoman [EXTRACTED 1.00]
 - **AI experiments routed through Cloudflare Worker** — index_semsearch, index_labrun, index_cloudflare_worker_api, worker_cari, worker_labelpadanan, index_ai_usage_limits [INFERRED 0.85]
 
-## Communities (49 total, 17 thin omitted)
+## Communities (52 total, 18 thin omitted)
 
 ### Community 0 - "Tab UI dan event"
-Cohesion: 0.08
-Nodes (34): Agreement metrics: accuracy, Cohen's kappa, recall/F1 for dinamis, ai() tab, akar() tab, Always-'formal' baseline comparator, document change handler, document click handler (event delegation), Cloudflare Worker API (/api/cari, /api/label, /api/status), DIS (contextual meaning entries) (+26 more)
-
-### Community 1 - "Peta sisipan dan graf akar"
 Cohesion: 0.11
-Nodes (29): AL() definite-article segment helper, Alignment markup {i|text|note} and «i|type|(text)», grafCache, grafData(), grafLayout(), Riwayat Hafs 'an 'Asim / Tanzil Uthmani text, Indonesian mushaf verse numbering (basmalah = 1:1 only), Insertion types: penegasan rujukan, penafsiran makna, pelengkap struktur, belum diklasifikasi (+21 more)
+Nodes (23): Agreement metrics: accuracy, Cohen's kappa, recall/F1 for dinamis, ai() tab, Always-'formal' baseline comparator, document change handler, document click handler (event delegation), Cloudflare Worker API (/api/cari, /api/label, /api/status), KEMENAG_PADANAN, document keydown handler (+15 more)
+
+### Community 1 - "V_FATIHAH verses"
+Cohesion: 0.29
+Nodes (9): AL() definite-article segment helper, Riwayat Hafs 'an 'Asim / Tanzil Uthmani text, Indonesian mushaf verse numbering (basmalah = 1:1 only), UNA() -una suffix segment helper, V_ALAQ verses, V_BAQARAH verses (2:1-6), V_FATIHAH verses, V_NAS verses (+1 more)
 
 ### Community 2 - "3. Brief desain untuk situs kita"
 Cohesion: 0.18
 Nodes (10): 1. Pola yang membuat situs terasa modern dan kredibel secara akademik, 2. Yang dihindari, 3.1 Tata letak per kelompok tab, 3.2 Komponen, 3.3 Token desain (satu lapisan `:root` + satu blok gelap + `[data-theme]`), 3.4 Aturan tipografi Arab, 3.5 Aturan seluler (390 px), 3. Brief desain untuk situs kita (+2 more)
 
 ### Community 3 - "Worker AI Cloudflare"
-Cohesion: 0.10
-Nodes (44): High, ambilIndeks(), ambilIstilahHitung(), ambilVektor(), AYAT, bacaTeks(), BATAS, batasi() (+36 more)
+Cohesion: 0.07
+Nodes (55): P2-5 Semantic search cold start (~20 s) and public quota use, Clean / positive, Critical, Findings, Fix in the repo vs. configure in the Cloudflare dashboard, Hardening plan (in order), High, Low (+47 more)
 
 ### Community 4 - "Kamus dan pencarian akar"
 Cohesion: 0.22
 Nodes (16): akarList(), Arabic/Latin diacritic normalization, Arabic triliteral/quadriliteral root, hasArabic(), kwicRow(), occurrences(), Root concordance (KWIC), rootAr() (+8 more)
 
-### Community 5 - "Findings"
-Cohesion: 0.18
-Nodes (10): Clean / positive, Critical, Findings, Fix in the repo vs. configure in the Cloudflare dashboard, Hardening plan (in order), Low, Medium, Security & DevOps review: korpus-quran-prototipe (+2 more)
+### Community 5 - "buat-corpus.js"
+Cohesion: 0.06
+Nodes (30): akar, akhir, awal, D, DIS, fs, hakCipta, html (+22 more)
 
 ### Community 6 - "esc"
-Cohesion: 0.08
-Nodes (42): ayatChips(), baca() tab, cari() tab, cariResults(), cur(), detail(), esc(), graf() tab (+34 more)
+Cohesion: 0.05
+Nodes (73): akar() tab, Alignment markup {i|text|note} and «i|type|(text)», ayatChips(), baca() tab, cari() tab, cariResults(), cur(), detail() (+65 more)
 
 ### Community 7 - "pulihkan-tanzil.js"
-Cohesion: 0.06
-Nodes (33): akar, akhir, awal, D, DIS, fs, hakCipta, html (+25 more)
+Cohesion: 0.10
+Nodes (21): AKAR, ayat(), B4, cek, D, DIS, disUbah, F (+13 more)
 
 ### Community 8 - "Findings"
 Cohesion: 0.12
-Nodes (16): Corpus data architecture audit (Corpus Data Engineer), Findings, P0, P1-1 Arabic text not verbatim Tanzil for 33 verses (NFC + 2:4 hamza), P1-2 Licensing and provenance metadata incomplete and not machine-readable, P1-3 No schema, no validation in the repo, no versioning, P2-1 Unstable, position-based identifiers, P2-2 Untyped linguistic annotation (+8 more)
+Nodes (15): Corpus data architecture audit (Corpus Data Engineer), Findings, P0, P1-1 Arabic text not verbatim Tanzil for 33 verses (NFC + 2:4 hamza), P1-2 Licensing and provenance metadata incomplete and not machine-readable, P1-3 No schema, no validation in the repo, no versioning, P2-1 Unstable, position-based identifiers, P2-2 Untyped linguistic annotation (+7 more)
 
 ### Community 9 - "Perbandingan anotasi QS 97–113 dengan Quranic Arabic Corpus (QAC)"
 Cohesion: 0.25
@@ -217,25 +219,33 @@ Nodes (4): A. Tugas 1: keputusan per ayat, B. Tugas 2: kebijakan baku, C. Tindak
 Cohesion: 0.50
 Nodes (3): Non-negotiable integrity rules, Project context (read first), Responsibilities
 
+### Community 49 - "pasang-muhammadiyah.js"
+Cohesion: 0.18
+Nodes (15): akar, ambil(), bacaData(), BERKAS_HTML, BERKAS_SUMBER, blok(), BULAN, dekode() (+7 more)
+
+### Community 50 - "pencari-pendanaan.md"
+Cohesion: 0.29
+Nodes (6): Aturan yang tidak boleh dilanggar, Cara kerja, Format laporan, Kategori yang wajib ditinjau, Konteks proyek, Profil pemilik (baca dulu)
+
 ## Knowledge Gaps
 - **8 isolated node(s):** `LAB_NAMA (SEA-LION v4, Gemma 4)`, `TABS`, `grafCache`, `UNA() -una suffix segment helper`, `Indonesian mushaf verse numbering (basmalah = 1:1 only)` (+3 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 224 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 258 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Findings` connect `Findings` to `Worker AI Cloudflare`?**
-  _High betweenness centrality (0.108) - this node is a cross-community bridge._
+- **Why does `Clean / positive` connect `Worker AI Cloudflare` to `pulihkan-tanzil.js`?**
+  _High betweenness centrality (0.156) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `labelPadanan()` (e.g. with `High` and `labRun()`) actually correct?**
   _`labelPadanan()` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `LAB_NAMA (SEA-LION v4, Gemma 4)`, `TABS`, `grafCache` to the rest of the system?**
   _8 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Tab UI dan event` be split into smaller, more focused modules?**
-  _Cohesion score 0.08205128205128205 - nodes in this community are weakly interconnected._
-- **Why does `Clean / positive` connect `Findings` to `pulihkan-tanzil.js`?**
-  _High betweenness centrality (0.099) - this node is a cross-community bridge._
-- **Should `Peta sisipan dan graf akar` be split into smaller, more focused modules?**
-  _Cohesion score 0.10606060606060606 - nodes in this community are weakly interconnected._
-- **Why does `q()` connect `pulihkan-tanzil.js` to `Findings`?**
-  _High betweenness centrality (0.097) - this node is a cross-community bridge._
+  _Cohesion score 0.10541310541310542 - nodes in this community are weakly interconnected._
+- **Why does `q()` connect `pulihkan-tanzil.js` to `Worker AI Cloudflare`?**
+  _High betweenness centrality (0.155) - this node is a cross-community bridge._
+- **Should `Worker AI Cloudflare` be split into smaller, more focused modules?**
+  _Cohesion score 0.06949152542372881 - nodes in this community are weakly interconnected._
+- **Should `buat-corpus.js` be split into smaller, more focused modules?**
+  _Cohesion score 0.05547652916073969 - nodes in this community are weakly interconnected._
