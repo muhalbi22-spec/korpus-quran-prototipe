@@ -1,374 +1,422 @@
 {
   "corpus.json": {
-    "mtime": 1793959872.7994106,
-    "seen": 1793959973.6203103,
+    "mtime": 1796061673.27196,
+    "seen": 1796247636.0129027,
     "ast_hash": "fe6cecc0c5defb55ca058ec718557ce9",
     "semantic_hash": ""
   },
   "worker.js": {
-    "mtime": 1794497684.3621764,
-    "seen": 1794498142.3642964,
+    "mtime": 1796061673.290579,
+    "seen": 1796247636.0129747,
     "ast_hash": "ffd8352b875f5a4df1f6d3aa62dc04ba",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1794497925.5877042,
-    "seen": 1794498142.3643723,
-    "ast_hash": "8dacda4ad4c8bf12eb6ae1be1a7ed686",
+    "mtime": 1796247582.113429,
+    "seen": 1796247636.013084,
+    "ast_hash": "e0e08be3814533dfade379937beca838",
     "semantic_hash": ""
   },
   ".claude/settings.json": {
-    "mtime": 1793541802.6873004,
-    "seen": 1793957561.4526074,
+    "mtime": 1796061673.2714918,
+    "seen": 1796247636.012899,
     "ast_hash": "3b541b9935fcf0831355da956f897645",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/akar.json": {
-    "mtime": 1793541802.693491,
-    "seen": 1793957561.452624,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0129213,
     "ast_hash": "424d94aae5209b5edd62ff3e5afffce5",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/fathur_AB.json": {
-    "mtime": 1793541802.6938214,
-    "seen": 1793957561.4526258,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0129232,
     "ast_hash": "1b123523b2e662119c75de407aa7d85f",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/fathur_C.json": {
-    "mtime": 1793541802.694287,
-    "seen": 1793957561.452627,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0129244,
     "ast_hash": "e3382365d9890b45e906edb46942a38f",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/fathur_DE.json": {
-    "mtime": 1793541802.6945543,
-    "seen": 1793957561.4526284,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.012926,
     "ast_hash": "229458baeceae9d80c3c6b2bf3180088",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/log-penerapan.json": {
-    "mtime": 1793541802.6949804,
-    "seen": 1793957561.4526298,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0129275,
     "ast_hash": "13641c8792a7dd15dfcc20a4134a4f9b",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/qac.json": {
-    "mtime": 1793541802.6953166,
-    "seen": 1793957561.452631,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0129294,
     "ast_hash": "eda34e55eac5199b89edaf602e151cb6",
     "semantic_hash": ""
   },
   "tools/buat-corpus.js": {
-    "mtime": 1793959872.8065805,
-    "seen": 1793959973.6203349,
+    "mtime": 1796061673.2869346,
+    "seen": 1796247636.0129623,
     "ast_hash": "01aeb784a1c2f95e9eeff9ee53d33446",
     "semantic_hash": ""
   },
   ".claude/CLAUDE.md": {
-    "mtime": 1793541802.6832764,
-    "seen": 1793957561.4526384,
+    "mtime": 1796061673.2669346,
+    "seen": 1796247636.0129766,
     "ast_hash": "9b31786b637be3c13978bec4c2330752",
     "semantic_hash": ""
   },
   ".claude/agents/anotator-irab.md": {
-    "mtime": 1793541802.6832764,
-    "seen": 1793957561.452641,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129805,
     "ast_hash": "46646cf78d5c5e2e579e17fbaf6b6699",
     "semantic_hash": ""
   },
   ".claude/agents/fathur.md": {
-    "mtime": 1793541802.6853395,
-    "seen": 1793957561.452645,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.012987,
     "ast_hash": "75887e416afc2a067ed407bc3432c14a",
     "semantic_hash": ""
   },
   ".claude/agents/leksikograf-akar.md": {
-    "mtime": 1793541802.6857746,
-    "seen": 1793957561.4526477,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129905,
     "ast_hash": "207f8db1426595f11c7d4eaeaaefa59a",
     "semantic_hash": ""
   },
   ".claude/agents/peneliti-makna-tafsir.md": {
-    "mtime": 1793541802.6859121,
-    "seen": 1793957561.4526489,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129936,
     "ast_hash": "3a308aa956942a0b50bc9b59727cc626",
     "semantic_hash": ""
   },
   ".claude/agents/pengawas-qac.md": {
-    "mtime": 1793541802.6862903,
-    "seen": 1793957561.4526505,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129964,
     "ast_hash": "b471103586689f365bf5ca388786b559",
     "semantic_hash": ""
   },
   ".claude/agents/pengembang-web.md": {
-    "mtime": 1793541802.6865335,
-    "seen": 1793957561.4526515,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129979,
     "ast_hash": "a0398c5325854bb0015d9d72af56384b",
     "semantic_hash": ""
   },
   ".claude/agents/penjaga-keamanan.md": {
-    "mtime": 1793541802.6867259,
-    "seen": 1793957561.4526527,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.012999,
     "ast_hash": "fbbb9fe16bc4d2d8e2444e8f39aa832d",
     "semantic_hash": ""
   },
   ".claude/agents/penyelaras-terjemahan.md": {
-    "mtime": 1793541802.6869454,
-    "seen": 1793957561.452654,
-    "ast_hash": "f248005c525a1d74cb539d41b8061273",
+    "mtime": 1796247582.1094291,
+    "seen": 1796247636.0130017,
+    "ast_hash": "a08fd1afb268e9d7a234102bb015de8e",
     "semantic_hash": ""
   },
   ".claude/agents/perancang-ux.md": {
-    "mtime": 1793541802.6871362,
-    "seen": 1793957561.4526546,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.013003,
     "ast_hash": "25d245cd1430d7e2fd16eb3d3fe532c1",
     "semantic_hash": ""
   },
   ".claude/agents/validator-data.md": {
-    "mtime": 1793541802.6873004,
-    "seen": 1793957561.4526613,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0130105,
     "ast_hash": "6877a2ea9212429333bce5994379855e",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526622,
-    "ast_hash": "a156b8bf16bbfe268a13715cbaed2e57",
+    "mtime": 1796247582.1094291,
+    "seen": 1796247636.013012,
+    "ast_hash": "503545bb748b2287e7aa5b526eff242d",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/README.md": {
-    "mtime": 1793541802.6911542,
-    "seen": 1793957561.45268,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.013079,
     "ast_hash": "a791d130b98b236b8c3209e8f4973104",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/qac_laporan.md": {
-    "mtime": 1793541802.6953166,
-    "seen": 1793957561.4526815,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0130808,
     "ast_hash": "a8a154c5899e3522fbe5537bfb3760ed",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/selaras-fathur.json": {
-    "mtime": 1793541802.6953166,
-    "seen": 1793957561.4526327,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0129313,
     "ast_hash": "cb249a0f518c205dd13943134c9c82ed",
     "semantic_hash": ""
   },
   ".claude/agents/desainer-islami.md": {
-    "mtime": 1793541802.6853395,
-    "seen": 1793957561.4526439,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129852,
     "ast_hash": "1bc923c38f06555aaea05561a710a09c",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/selaras-fathur.md": {
-    "mtime": 1793541802.6953166,
-    "seen": 1793957561.4526825,
+    "mtime": 1796061673.2818162,
+    "seen": 1796247636.0130823,
     "ast_hash": "cba10ad8d3dba1333ed7eb91a44fb180",
     "semantic_hash": ""
   },
   "docs/design/SYSTEM.md": {
-    "mtime": 1793956454.3185916,
-    "seen": 1793957561.4526732,
+    "mtime": 1796061673.2798142,
+    "seen": 1796247636.0130672,
     "ast_hash": "d003b81acea103b2428872508d6989c3",
     "semantic_hash": ""
   },
   "docs/design/riset-2026-11.md": {
-    "mtime": 1793956454.3201096,
-    "seen": 1793957561.4526744,
+    "mtime": 1796061673.2805514,
+    "seen": 1796247636.0130692,
     "ast_hash": "018d43e3bd36503c54d20d5e3c0b3070",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/fathur_konsisten.json": {
-    "mtime": 1793959872.8056347,
-    "seen": 1793959973.620315,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.0129113,
     "ast_hash": "8a601a1873189ed9207f3d7c6d0d0688",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/fathur_lama.json": {
-    "mtime": 1793959872.8056347,
-    "seen": 1793959973.6203172,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.0129135,
     "ast_hash": "b161f56a90a6503e940b22f827819509",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/log-penerapan.json": {
-    "mtime": 1793959872.8056347,
-    "seen": 1793959973.620319,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.0129154,
     "ast_hash": "affc7fc9dee08bb4c8f3bde05e1fb103",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/qac_lama.json": {
-    "mtime": 1793959872.8056347,
-    "seen": 1793959973.6203206,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.012917,
     "ast_hash": "eaf348ebd165b573d990d642a800b611",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/tanzil-pemulihan.json": {
-    "mtime": 1793959872.8056347,
-    "seen": 1793959973.620322,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.0129185,
     "ast_hash": "2b70310178f84559bb4b452f3e0b5e28",
     "semantic_hash": ""
   },
   "tools/pulihkan-tanzil.js": {
-    "mtime": 1793959872.8065805,
-    "seen": 1793959973.620336,
+    "mtime": 1796061673.290579,
+    "seen": 1796247636.012972,
     "ast_hash": "22142699adcb43340bb05c9a8e0d5470",
     "semantic_hash": ""
   },
   ".claude/agents/academic-research-specialist.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526398,
+    "mtime": 1796061673.2708428,
+    "seen": 1796247636.0129788,
     "ast_hash": "9098ea997134e45dc270421523abeb1f",
     "semantic_hash": ""
   },
   ".claude/agents/arabic-linguistics-specialist.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526417,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129821,
     "ast_hash": "6516f01a12b15ada7b3a36a4e9de1a17",
     "semantic_hash": ""
   },
   ".claude/agents/corpus-data-engineer.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526432,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129836,
     "ast_hash": "a1e2e92482f52a9e9abc9587229db848",
     "semantic_hash": ""
   },
   ".claude/agents/full-stack-developer.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526463,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0129886,
     "ast_hash": "055eeaa56630262d710b0d8f1f9adc13",
     "semantic_hash": ""
   },
   ".claude/agents/project-manager.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526556,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0130043,
     "ast_hash": "a56331ac8b26b3c8133e43ae8f91b9ae",
     "semantic_hash": ""
   },
   ".claude/agents/qa-engineer.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526567,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.013006,
     "ast_hash": "df4dbb18f8472d3a33539639f9abace6",
     "semantic_hash": ""
   },
   ".claude/agents/security-devops-engineer.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.452658,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.0130079,
     "ast_hash": "0c45ebc996a25cb60040aa5e60a76b08",
     "semantic_hash": ""
   },
   ".claude/agents/ui-ux-specialist.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.4526603,
+    "mtime": 1796061673.2709272,
+    "seen": 1796247636.013009,
     "ast_hash": "3a0f17a66919b71fd653eab83c6d70bb",
     "semantic_hash": ""
   },
   "data/sumber/tanzil-uthmani-1.1.txt": {
-    "mtime": 1793959872.8004508,
-    "seen": 1793959973.6203678,
+    "mtime": 1796061673.2749348,
+    "seen": 1796247636.0130472,
     "ast_hash": "7410caf5dc5b337de917b47ed887e3cb",
     "semantic_hash": ""
   },
   "docs/ARCHITECTURE.md": {
-    "mtime": 1793959872.8004508,
-    "seen": 1793959973.6203692,
+    "mtime": 1796061673.2749348,
+    "seen": 1796247636.0130498,
     "ast_hash": "546292a496fdbc71ae071a96898d2040",
     "semantic_hash": ""
   },
   "docs/DATA_SOURCES.md": {
-    "mtime": 1793959872.8004508,
-    "seen": 1793959973.6203704,
+    "mtime": 1796061673.2796285,
+    "seen": 1796247636.0130517,
     "ast_hash": "3c8ffc7cda7d6382cc600889e15e472e",
     "semantic_hash": ""
   },
   "docs/ROADMAP.md": {
-    "mtime": 1793959872.8004508,
-    "seen": 1793959973.6203718,
+    "mtime": 1796061673.2796285,
+    "seen": 1796247636.0130537,
     "ast_hash": "8883185da7c2e013e2dfc536c81120ff",
     "semantic_hash": ""
   },
   "docs/audit-2026-11/README.md": {
-    "mtime": 1793956454.3163967,
-    "seen": 1793957561.452667,
+    "mtime": 1796061673.2796285,
+    "seen": 1796247636.0130556,
     "ast_hash": "9c789279f8bf5a51f78ba7d5d46fe274",
     "semantic_hash": ""
   },
   "docs/audit-2026-11/academic.md": {
-    "mtime": 1793956454.3185916,
-    "seen": 1793957561.4526677,
+    "mtime": 1796061673.2798142,
+    "seen": 1796247636.013057,
     "ast_hash": "354fa2f061fce866eedb1f44ed7c8e2b",
     "semantic_hash": ""
   },
   "docs/audit-2026-11/data.md": {
-    "mtime": 1793956454.3185916,
-    "seen": 1793957561.4526684,
+    "mtime": 1796061673.2798142,
+    "seen": 1796247636.013059,
     "ast_hash": "6d3dfdbbbba41629601468e7307cab0c",
     "semantic_hash": ""
   },
   "docs/audit-2026-11/linguistics.md": {
-    "mtime": 1793956454.3185916,
-    "seen": 1793957561.4526694,
+    "mtime": 1796061673.2798142,
+    "seen": 1796247636.0130606,
     "ast_hash": "4eeb2ee4db7e161c60706d4e890240e8",
     "semantic_hash": ""
   },
   "docs/audit-2026-11/qa.md": {
-    "mtime": 1793956454.3185916,
-    "seen": 1793957561.45267,
+    "mtime": 1796061673.2798142,
+    "seen": 1796247636.0130622,
     "ast_hash": "6aeb17b48643095f1e4923c32309a6df",
     "semantic_hash": ""
   },
   "docs/audit-2026-11/security.md": {
-    "mtime": 1793956454.3185916,
-    "seen": 1793957561.4526713,
+    "mtime": 1796061673.2798142,
+    "seen": 1796247636.013064,
     "ast_hash": "17d853a3c912c1ec71d90bd3782ba7ff",
     "semantic_hash": ""
   },
   "docs/audit-2026-11/ui-ux.md": {
-    "mtime": 1793956454.3185916,
-    "seen": 1793957561.452672,
+    "mtime": 1796061673.2798142,
+    "seen": 1796247636.0130656,
     "ast_hash": "a560704f8c9531cb31075e345e7b66fe",
     "semantic_hash": ""
   },
   "docs/organization/AGENTS.md": {
-    "mtime": 1793956454.3201096,
-    "seen": 1793957561.4526753,
-    "ast_hash": "0052a51c86ad3bb68aef006bdabfacec",
+    "mtime": 1796247624.5543315,
+    "seen": 1796247636.0130706,
+    "ast_hash": "7c0911e6e29f72416022d3c4f7c8addc",
     "semantic_hash": ""
   },
   "docs/organization/WORKFLOW.md": {
-    "mtime": 1793956454.3204942,
-    "seen": 1793957561.4526763,
+    "mtime": 1796061673.280757,
+    "seen": 1796247636.0130718,
     "ast_hash": "84e10611df149208d14b8581edc657c8",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/README.md": {
-    "mtime": 1793959872.8004508,
-    "seen": 1793959973.6203876,
+    "mtime": 1796061673.280757,
+    "seen": 1796247636.0130734,
     "ast_hash": "ac93d41179b3dbd6f2cf96174bf39001",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/fathur_lama.md": {
-    "mtime": 1793959872.8056347,
-    "seen": 1793959973.6203887,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.0130749,
     "ast_hash": "f179a8a36557c1f067c79392b8663001",
     "semantic_hash": ""
   },
   "docs/tinjauan-21-surah/qac_lama_laporan.md": {
-    "mtime": 1793959872.8056347,
-    "seen": 1793959973.6203902,
+    "mtime": 1796061673.280872,
+    "seen": 1796247636.0130768,
     "ast_hash": "8813235e304c3d316ef6ee19e4090ed7",
     "semantic_hash": ""
   },
   ".claude/hooks/cek-sebelum-tayang.sh": {
-    "mtime": 1794497684.3541765,
-    "seen": 1794498142.364237,
-    "ast_hash": "6d1692ed04e2e1627f8ac4a135dce20e",
+    "mtime": 1796247582.1094291,
+    "seen": 1796247636.0128827,
+    "ast_hash": "76a968f11ab188b12108b54b27f7d6ad",
     "semantic_hash": ""
   },
   ".claude/hooks/simpan-dan-cadangkan.sh": {
-    "mtime": 1794497684.3585527,
-    "seen": 1794498142.3642478,
+    "mtime": 1796061673.2714918,
+    "seen": 1796247636.0128937,
     "ast_hash": "b602cb2f733bc22be1590b0660f6abc3",
+    "semantic_hash": ""
+  },
+  "data/sumber/hassan-alfurqan-terjemahan.json": {
+    "mtime": 1796247582.1094291,
+    "seen": 1796247636.0129051,
+    "ast_hash": "5151d0a613580b1d82c62c8ca27cb580",
+    "semantic_hash": ""
+  },
+  "data/sumber/quranmu-terjemahan-id.json": {
+    "mtime": 1796247582.1094291,
+    "seen": 1796247636.0129075,
+    "ast_hash": "2511656d8d3eb8d808553140db6b7ab4",
+    "semantic_hash": ""
+  },
+  "data/sumber/thalib-tarjamah-tafsiriyah.json": {
+    "mtime": 1796247582.1094291,
+    "seen": 1796247636.0129085,
+    "ast_hash": "4ab65d47f130d1b08209339e13ab7c0b",
+    "semantic_hash": ""
+  },
+  "tools/pasang-hassan.js": {
+    "mtime": 1796247582.113429,
+    "seen": 1796247636.0129654,
+    "ast_hash": "b28941bece3e5f3f29ea37d58b251707",
+    "semantic_hash": ""
+  },
+  "tools/pasang-muhammadiyah.js": {
+    "mtime": 1796247582.113429,
+    "seen": 1796247636.0129676,
+    "ast_hash": "c95c0232f39d70ee5a82cc7611f3129b",
+    "semantic_hash": ""
+  },
+  "tools/pasang-thalib.js": {
+    "mtime": 1796247582.113429,
+    "seen": 1796247636.0129693,
+    "ast_hash": "070826f894b0e6987614cdee033e5b19",
+    "semantic_hash": ""
+  },
+  ".claude/agents/pencari-pendanaan.md": {
+    "mtime": 1796247613.0654309,
+    "seen": 1796247636.0129917,
+    "ast_hash": "06b2e175d3b1a3f8e3265410ab5bff7d",
+    "semantic_hash": ""
+  },
+  ".claude/agents/pengampu-terjemahan-muhammadiyah.md": {
+    "mtime": 1796247582.1054292,
+    "seen": 1796247636.012995,
+    "ast_hash": "7ba6efcb6037def7db6fecb9cd563620",
     "semantic_hash": ""
   }
 }

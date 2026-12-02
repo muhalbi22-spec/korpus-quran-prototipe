@@ -1,6 +1,7 @@
 {
+  "1": "V_FATIHAH verses",
   "2": "3. Brief desain untuk situs kita",
-  "5": "Findings",
+  "5": "buat-corpus.js",
   "6": "esc",
   "7": "pulihkan-tanzil.js",
   "8": "Findings",
@@ -43,5 +44,8 @@
   "45": "audit-2026-11/README.md",
   "46": "tinjauan-21-surah/README.md",
   "47": "simpan-dan-cadangkan.sh",
-  "48": "cek-sebelum-tayang.sh"
+  "48": "cek-sebelum-tayang.sh",
+  "49": "pasang-muhammadiyah.js",
+  "50": "pencari-pendanaan.md",
+  "51": "pengampu-terjemahan-muhammadiyah.md"
 }

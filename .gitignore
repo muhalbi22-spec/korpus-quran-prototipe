@@ -17,3 +17,7 @@ public/
 
 # Dependensi
 node_modules/
+
+# Data pribadi pemilik dan laporan pendanaan (repositori publik, jangan di-commit)
+.claude/*.local.md
+.claude/laporan-pendanaan/
