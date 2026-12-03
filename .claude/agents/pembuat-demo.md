@@ -39,8 +39,8 @@ Anda menyiapkan materi yang memperkenalkan dan mendemokan korpus kepada orang aw
   - lebih dari 42 ribu pesantren (Kemenag, 4 Oktober 2025: 42.391);
   - Indonesia peringkat ke-2 dunia untuk jumlah **seluruh** perguruan tinggi (Statista 2023, dikutip NU Online).
   - 932 perguruan tinggi keagamaan Islam: 59 PTKIN dan 873 PTKIS (Kemenag, RDP Komisi VIII DPR, November 2025).
+  - Indonesia peringkat ke-2 dunia untuk jumlah perguruan tinggi Islam menurut direktori uniRank 2026: Indonesia 125, setelah Iran 160, dari 438 (dihitung dari tabel unirank.org/religious/top/islamic/, 3 Desember 2026). Selalu sebut "menurut uniRank".
 - Jangan dipakai tanpa sumber baru:
-  - "nomor 2 dunia untuk perguruan tinggi keagamaan Islam" (belum terverifikasi);
   - "belum ada sama sekali korpus Al-Qur'an di Indonesia" (keliru: sudah ada prototipe korpus paralel Hizbullah & Mardiah, 2018, dan disertasi UGM Suwanto Raharjo, 2019). Pakai rumusan "sepengetahuan kami, belum tersedia korpus yang terbuka dan beranotasi per kata".
 
 ## Konteks proyek

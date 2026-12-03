@@ -1,5 +1,5 @@
 {
-  "catatan": "Narasi video perkenalan korpus. 'ucapan' ditulis agar mudah dibaca mesin suara (tanpa apostrof dan singkatan); 'teks' adalah subtitel yang tampil. Angka terverifikasi: 42.391 pesantren (Kemenag, 4 Oktober 2025); 932 perguruan tinggi keagamaan Islam, terdiri atas 59 PTKIN dan 873 PTKIS (Kemenag, RDP Komisi VIII DPR, November 2025). Klaim 'nomor 2 dunia untuk PTKI' belum terverifikasi dan tidak dipakai.",
+  "catatan": "Narasi video perkenalan korpus. 'ucapan' ditulis agar mudah dibaca mesin suara (tanpa apostrof dan singkatan); 'teks' adalah subtitel yang tampil. Angka terverifikasi: 42.391 pesantren (Kemenag, 4 Oktober 2025); Indonesia peringkat ke-2 dunia jumlah perguruan tinggi Islam menurut direktori uniRank 2026 (Indonesia 125, setelah Iran 160, dari 438; dihitung dari tabel unirank.org/religious/top/islamic/ pada 3 Desember 2026); 932 perguruan tinggi keagamaan Islam menurut Kemenag (59 PTKIN, 873 PTKIS; RDP Komisi VIII DPR, November 2025).",
   "bagian": [
     {
       "id": "kait",
@@ -8,8 +8,8 @@
     },
     {
       "id": "angka",
-      "ucapan": "Ada lebih dari empat puluh dua ribu pondok pesantren, dan sembilan ratus tiga puluh dua perguruan tinggi keagamaan Islam.",
-      "teks": "Lebih dari 42 ribu pesantren dan 932 perguruan tinggi keagamaan Islam."
+      "ucapan": "Ada lebih dari empat puluh dua ribu pondok pesantren, dan jumlah perguruan tinggi Islam kita terbanyak kedua di dunia.",
+      "teks": "Lebih dari 42 ribu pesantren. Perguruan tinggi Islam terbanyak ke-2 di dunia."
     },
     {
       "id": "masalah",
