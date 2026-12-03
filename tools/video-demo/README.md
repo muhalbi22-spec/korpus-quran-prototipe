@@ -24,6 +24,11 @@ dan empat fitur unggulan (terjemahan paralel, treebank, peta sisipan, asisten ko
    `pip install piper-tts`, unduh `id_ID-news_tts-medium.onnx` dan `.onnx.json` dari
    huggingface.co/rhasspy/piper-voices (id/id_ID/news_tts/medium), lalu
    `python3 tools/video-demo/buat-suara.py id_ID-news_tts-medium.onnx /folder/kerja/suara 0.85`
+   Suara yang lebih natural dengan ElevenLabs (butuh API key dengan izin Text to Speech, dikirim
+   lewat header `xi-api-key`; di komputer sendiri isi variabel `ELEVENLABS_API_KEY`):
+   `python3 tools/video-demo/buat-suara.py elevenlabs:nPczCjzI2devNBz1zQrb /folder/kerja/suara 1.0`
+   (`nPczCjzI2devNBz1zQrb` = suara bawaan "Brian"; ganti dengan ID suara lain bila perlu.
+   Kalimat diambil dari `ucapan_alami` bila ada. Perhatikan ketentuan lisensi paket ElevenLabs Anda.)
 3. Buat video: `node tools/video-demo/buat-reels.js /folder/kerja/layar /folder/kerja/suara /folder/kerja/reels.mp4`
 
 Ubah kalimat narasi dan subtitel di `narasi.json`; waktu adegan mengikuti panjang suara secara otomatis.
