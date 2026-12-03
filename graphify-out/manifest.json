@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "tools/video-demo/README.md": {
-    "mtime": 1796299702.8597162,
-    "seen": 1796299704.1301498,
-    "ast_hash": "b9bfb98a0cc34ef192141ba4d5e630fb",
+    "mtime": 1796301156.7310266,
+    "seen": 1796301157.7661397,
+    "ast_hash": "97a241737592606eb0f73ee83b670de0",
     "semantic_hash": ""
   },
   "tools/video-demo/animasi.html": {
@@ -456,15 +456,15 @@
     "semantic_hash": ""
   },
   "tools/video-demo/buat-suara.py": {
-    "mtime": 1796299260.7796109,
-    "seen": 1796299704.1298625,
-    "ast_hash": "8fb1ec934dcec661778340aac2153a70",
+    "mtime": 1796300911.663151,
+    "seen": 1796301157.7660673,
+    "ast_hash": "d62910171d62559824f2c24929dc0ee6",
     "semantic_hash": ""
   },
   "tools/video-demo/narasi.json": {
-    "mtime": 1796300196.8869696,
-    "seen": 1796300428.625441,
-    "ast_hash": "b47a9fc9d18e705540673aab9251ea2f",
+    "mtime": 1796300911.6422348,
+    "seen": 1796301157.7660716,
+    "ast_hash": "8342ea739e208d202baa6e21bf81a7a4",
     "semantic_hash": ""
   },
   "tools/video-demo/rekam-chat.js": {
