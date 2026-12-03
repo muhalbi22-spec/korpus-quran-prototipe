@@ -1,5 +1,6 @@
 {
-  "1": "V_FATIHAH verses",
+  "0": "baca() tab",
+  "1": "SURAHS",
   "2": "3. Brief desain untuk situs kita",
   "5": "buat-corpus.js",
   "6": "esc",
@@ -47,5 +48,12 @@
   "48": "cek-sebelum-tayang.sh",
   "49": "pasang-muhammadiyah.js",
   "50": "pencari-pendanaan.md",
-  "51": "pengampu-terjemahan-muhammadiyah.md"
+  "51": "pengampu-terjemahan-muhammadiyah.md",
+  "52": "Findings",
+  "53": "pasang-hassan.js",
+  "54": "pasang-thalib.js",
+  "55": "buat-video.js",
+  "56": "ref_fs",
+  "57": "pembuat-demo.md",
+  "58": "video-demo/README.md"
 }
