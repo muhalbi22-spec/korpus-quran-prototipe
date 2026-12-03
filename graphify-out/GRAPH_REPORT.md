@@ -1,7 +1,7 @@
 # Graph Report - korpus-quran-prototipe  (2026-12-03)
 
 ## Corpus Check
-- 76 files · ~234,204 words
+- 76 files · ~234,277 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .jsonc 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fbbab8e6`
+- Built from commit: `7c6c78b6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -265,7 +265,7 @@ Cohesion: 0.50
 Nodes (5): Agreement metrics: accuracy, Cohen's kappa, recall/F1 for dinamis, Always-'formal' baseline comparator, LAB_NAMA (SEA-LION v4, Gemma 4), labMetrics(), labStatsHtml()
 
 ## Knowledge Gaps
-- **8 isolated node(s):** `KEMENAG_SUMBER`, `NU_SUMBER`, `grafCache`, `UNA() -una suffix segment helper`, `Indonesian mushaf verse numbering (basmalah = 1:1 only)` (+3 more)
+- **8 isolated node(s):** `grafCache`, `UNA() -una suffix segment helper`, `Indonesian mushaf verse numbering (basmalah = 1:1 only)`, `KEMENAG_SUMBER`, `NU_SUMBER` (+3 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 288 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -276,7 +276,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.173) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `labelPadanan()` (e.g. with `High` and `labRun()`) actually correct?**
   _`labelPadanan()` has 3 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `KEMENAG_SUMBER`, `NU_SUMBER`, `grafCache` to the rest of the system?**
+- **What connects `grafCache`, `UNA() -una suffix segment helper`, `Indonesian mushaf verse numbering (basmalah = 1:1 only)` to the rest of the system?**
   _8 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `SURAHS` be split into smaller, more focused modules?**
   _Cohesion score 0.11088709677419355 - nodes in this community are weakly interconnected._

@@ -63,8 +63,8 @@
 
 <div class="adegan tengah" id="a-angka">
   <div class="kartu-angka" id="ka1"><div class="n"><span id="n-pes">0</span>+</div><div class="k">pondok pesantren</div></div>
-  <div class="kartu-angka" id="ka2"><div class="n">Ke-2</div><div class="k">di dunia untuk jumlah perguruan tinggi</div></div>
-  <div class="sumber" id="sum1">Sumber: Kemenag (4 Oktober 2025: 42.391 pesantren); Statista 2023, dikutip NU Online.</div>
+  <div class="kartu-angka" id="ka2"><div class="n" id="n-ptki">0</div><div class="k">perguruan tinggi keagamaan Islam<br><span class="sumber">59 negeri dan 873 swasta</span></div></div>
+  <div class="sumber" id="sum1">Sumber: Kemenag (pesantren per 4 Oktober 2025: 42.391; PTKI pada RDP Komisi VIII DPR, November 2025).</div>
 </div>
 
 <div class="adegan tengah" id="a-masalah">
@@ -150,7 +150,8 @@
 
     adegan($('a-angka'), W.angka, t);
     $('n-pes').textContent = Math.round(42000 * halus((t - W.angka.a) / 2.2)).toLocaleString('id-ID');
-    [['ka1', 0], ['ka2', 2.4], ['sum1', 3.6]].forEach(([id, d]) => {
+    $('n-ptki').textContent = Math.round(932 * halus((t - W.angka.a - 2.6) / 1.8));
+    [['ka1', 0], ['ka2', 2.4], ['sum1', 4.2]].forEach(([id, d]) => {
       const o = halus((t - W.angka.a - d) / 0.5);
       $(id).style.opacity = o; $(id).style.transform = `translateX(${(1 - o) * 40}px)`;
     });
