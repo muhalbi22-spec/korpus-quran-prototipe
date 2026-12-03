@@ -19,7 +19,7 @@ The Indonesian Quranic Corpus is developed with Claude Code subagents defined in
 Claude Code subagents cannot start other subagents. The **main Claude Code session acts as Chief AI Officer** and runs the workflow in `WORKFLOW.md`: it delegates to specialists, collects their reports, and performs final integration. The `project-manager` agent is used for planning, briefs, reviews, and roadmap maintenance.
 
 ## Existing specialist helpers (kept, not removed)
-Thirteen helper agents stay available. They are narrower helpers that work under one of the core roles:
+Fourteen helper agents stay available. They are narrower helpers that work under one of the core roles:
 
 | Helper | Works under | Notes |
 |---|---|---|
@@ -36,5 +36,6 @@ Thirteen helper agents stay available. They are narrower helpers that work under
 | `pengembang-web.md` | Full-Stack Developer | Earlier web developer brief |
 | `penjaga-keamanan.md` | Security & DevOps Engineer | Earlier security brief |
 | `pencari-pendanaan.md` | Academic Research Specialist + Project Manager | Finds and matches PhD scholarships and project funding against the owner's private profile (`.claude/profil-pendanaan.local.md`, not committed); drafts concept notes; never applies or contacts anyone |
+| `pembuat-demo.md` | UI/UX Design Specialist + Academic Research Specialist | Introduction and demo materials: animated demo video (`tools/video-demo/`), scripts, one-pagers, captions, pitches; never uploads or contacts anyone |
 
 Whether to merge these helpers into the core roles is a roadmap decision for the owner (see `docs/ROADMAP.md`).

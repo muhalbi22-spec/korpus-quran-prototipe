@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=540">
+<title>Animasi demo korpus</title>
+<!--
+  Video demo 60 detik (vertikal 1080 x 1920). Setiap bingkai digambar oleh render(t), t dalam detik,
+  sehingga hasilnya tetap sama setiap kali dibuat. Gambar situs berasal dari rekam-layar.js;
+  teks Arab hanya tampil lewat gambar itu dan tidak pernah diketik di berkas ini.
+  Folder gambar dibaca dari parameter ?aset=<URL folder>.
+-->
+<style>
+  :root{--hijau:#1f3a2e;--hijau2:#2c5141;--gading:#f6f1e6;--emas:#d4ae55;--emas2:#f3e2b0;--tinta:#1d2520}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:540px;height:960px;overflow:hidden;background:var(--hijau);font-family:Inter,system-ui,sans-serif;color:var(--gading)}
+  .lapis{position:absolute;inset:0;opacity:0}
+  .pola{position:absolute;inset:0;opacity:.07;background-image:radial-gradient(circle at 1px 1px,var(--emas) 1px,transparent 0);background-size:22px 22px}
+  #kait{display:flex;flex-direction:column;justify-content:center;padding:0 44px;gap:18px}
+  #kait .garis{width:64px;height:4px;border-radius:2px;background:var(--emas)}
+  #kait h1{font-size:42px;line-height:1.18;font-weight:700;letter-spacing:-.5px}
+  #kait h1 span{color:var(--emas)}
+  #kait p{font-size:17px;color:#cfd8d2}
+  #hp{position:absolute;left:60px;top:58px;width:420px;height:747px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 18px 50px rgba(0,0,0,.45);border:6px solid #0f1f18;opacity:0}
+  .geser{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+  .geser img{position:absolute;left:0;top:0;width:1080px;height:1920px}
+  .sorot{position:absolute;border:7px solid var(--emas);border-radius:22px;background:rgba(212,174,85,.10);opacity:0}
+  .catatan{position:absolute;left:40px;right:40px;background:var(--emas2);color:var(--tinta);border-radius:14px;padding:12px 16px;font-size:17px;font-weight:600;line-height:1.3;box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0}
+  .catatan small{display:block;font-weight:500;font-size:14px;color:#4b3a10;margin-top:2px}
+  #banding{padding:92px 36px 0}
+  #banding h2{font-size:28px;font-weight:700;margin-bottom:8px}
+  #banding .sub{font-size:16px;color:#cfd8d2;margin-bottom:26px}
+  .baris{background:var(--gading);color:var(--tinta);border-radius:16px;padding:16px 18px;margin-bottom:14px;opacity:0}
+  .baris b{display:block;font-size:14px;letter-spacing:.4px;text-transform:uppercase;color:#6b5a2a;margin-bottom:4px}
+  .baris span{font-size:20px;font-weight:600;line-height:1.3}
+  .baris em{font-style:normal;background:var(--emas2);padding:0 4px;border-radius:4px}
+  #banding .tutup{font-size:21px;font-weight:600;color:var(--emas);margin-top:18px;opacity:0;line-height:1.35}
+  .label{position:absolute;left:60px;top:18px;font-size:15px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--emas);opacity:0}
+  #angka{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px;text-align:center;padding:0 30px}
+  #angka .trio{display:flex;gap:26px}
+  #angka .n{font-size:54px;font-weight:800;color:var(--emas);line-height:1}
+  #angka .k{font-size:16px;color:#cfd8d2;margin-top:6px}
+  #angka .lencana{background:var(--emas2);color:#4a3300;font-weight:700;font-size:16px;padding:8px 16px;border-radius:999px}
+  #angka h2{font-size:26px;line-height:1.3;font-weight:700;max-width:440px}
+  #akhir{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:0 40px}
+  #akhir h2{font-size:32px;line-height:1.22;font-weight:800}
+  #akhir h2 span{color:var(--emas)}
+  #akhir .qr{width:190px;height:190px;border-radius:16px;background:#fff;padding:8px}
+  #akhir .url{font-size:15px;color:var(--emas2);font-weight:600;word-break:break-all}
+  #akhir .nama{font-size:15px;color:#cfd8d2}
+  #akhir .judul{font-size:19px;font-weight:700}
+  #teks{position:absolute;left:22px;right:22px;bottom:26px;min-height:92px;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(10,22,16,.82);border-radius:16px;padding:12px 18px;font-size:19px;line-height:1.35;font-weight:600;color:#fff}
+</style>
+</head>
+<body>
+<div class="pola"></div>
+
+<div id="kait" class="lapis">
+  <div class="garis"></div>
+  <h1>Ada kata dalam terjemahan Al-Qur'an yang <span>tidak ada</span> di teks Arabnya.</h1>
+  <p>Korpus Al-Qur'an Terjemahan Indonesia</p>
+</div>
+
+<div class="label" id="lbl"></div>
+<div id="hp">
+  <div class="geser" id="g-paralel"><img id="i-paralel" alt=""><div class="sorot" id="s-kemenag" style="left:46px;top:880px;width:990px;height:168px"></div><div class="sorot" id="s-hassan" style="left:46px;top:1578px;width:990px;height:168px"></div></div>
+  <div class="geser" id="g-baca"><img id="i-baca" alt=""></div>
+  <div class="geser" id="g-tree"><img id="i-tree" alt=""></div>
+  <div class="geser" id="g-sisipan"><img id="i-sisipan" alt=""></div>
+</div>
+<div class="catatan" id="c-kemenag" style="top:560px">Kemenag: "(ke dalam neraka)", dalam kurung<small>Kata "neraka" tidak ada di teks Arabnya: tambahan penerjemah.</small></div>
+<div class="catatan" id="c-hassan" style="top:430px">A. Hassan: "...niscaya Kami sentak jambulnya."<small>Tanpa kata "neraka".</small></div>
+
+<div id="banding" class="lapis">
+  <h2>QS Al-'Alaq [96]:15</h2>
+  <div class="sub">Tiga terjemahan, tiga keputusan penerjemah</div>
+  <div class="baris" id="b1"><b>Kemenag</b><span><em>(ke dalam neraka)</em>, ditandai kurung</span></div>
+  <div class="baris" id="b2"><b>A. Hassan, Al-Furqan</b><span>Tidak memuat kata "neraka"</span></div>
+  <div class="baris" id="b3"><b>Tarjamah Tafsiriyah</b><span><em>ke dalam neraka</em>, tanpa penanda apa pun</span></div>
+  <div class="tutup" id="b4">Semuanya sah. Tetapi pembaca jarang diberi tahu.</div>
+</div>
+
+<div id="angka" class="lapis">
+  <div class="lencana">Purwarupa sudah berjalan</div>
+  <div class="trio">
+    <div><div class="n" id="n1">0</div><div class="k">surah</div></div>
+    <div><div class="n" id="n2">0</div><div class="k">ayat</div></div>
+    <div><div class="n" id="n3">0</div><div class="k">kata</div></div>
+  </div>
+  <h2>Untuk santri, guru, dan peneliti: belajar langsung dari ayat.</h2>
+  <div class="lencana">Draf, belum divalidasi ahli</div>
+</div>
+
+<div id="akhir" class="lapis">
+  <h2>Mari tuntaskan <span>30 juz</span>, divalidasi para ahli.</h2>
+  <div class="judul">Dukung wakaf ilmu ini</div>
+  <img class="qr" id="i-qr" alt="Kode QR situs korpus">
+  <div class="url">korpus-quran-prototipe.muhalbi22.workers.dev</div>
+  <div class="nama">Muhammad Albie Fathurrahman</div>
+</div>
+
+<div id="teks"></div>
+
+<script>
+  const aset = new URLSearchParams(location.search).get('aset') || '.';
+  const gambar = { 'i-paralel': 'adegan-paralel.jpg', 'i-baca': 'adegan-baca.jpg', 'i-tree': 'adegan-treebank.jpg', 'i-sisipan': 'adegan-sisipan.jpg', 'i-qr': 'qr.png' };
+  for (const [id, f] of Object.entries(gambar)) document.getElementById(id).src = aset + '/' + f;
+  window.siap = Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((r) => { im.onload = r; im.onerror = r; })))
+    .then(() => document.fonts.ready);
+
+  const $ = (id) => document.getElementById(id);
+  const jepit = (x) => Math.max(0, Math.min(1, x));
+  const halus = (x) => { x = jepit(x); return x * x * (3 - 2 * x); };
+  // Naik dari a ke b, turun dari c ke d (detik).
+  const muncul = (t, a, b, c, d) => halus((t - a) / (b - a)) * (d === undefined ? 1 : 1 - halus((t - c) / (d - c)));
+  const antara = (t, a, b, x, y) => x + (y - x) * halus((t - a) / (b - a));
+
+  // Kamera di dalam bingkai ponsel: fokus pada titik (fx, fy) gambar dengan perbesaran s.
+  const K = 420 / 1080;
+  const kamera = (el, s, fx, fy) => {
+    // Titik fokus dijepit supaya kamera tidak keluar dari tepi gambar (tidak ada area kosong).
+    const sx = 210 / (K * s), sy = 373.5 / (K * s);
+    fx = Math.max(sx, Math.min(1080 - sx, fx)); fy = Math.max(sy, Math.min(1920 - sy, fy));
+    const tx = 210 - fx * K * s, ty = 373.5 - fy * K * s;
+    el.style.transform = `translate(${tx}px,${ty}px) scale(${K * s})`;
+  };
+
+  const SUBTITEL = [
+    [0, 5, 'Tahukah Anda, ada kata dalam terjemahan Al-Qur\'an yang tidak ada di teks Arabnya?'],
+    [5, 10, 'Di QS Al-\'Alaq ayat 15, terjemahan Kemenag menulis "(ke dalam neraka)" di dalam kurung.'],
+    [10, 15, 'Kata "neraka" itu tambahan penerjemah. A. Hassan tidak memuatnya.'],
+    [15, 20, 'Terjemahan lain memasukkannya tanpa tanda apa pun.'],
+    [20, 25, 'Semuanya sah, tetapi pembaca jarang diberi tahu.'],
+    [25, 33, 'Karena itu saya membangun korpus yang menghubungkan setiap kata terjemahan dengan kata Arabnya,'],
+    [33, 40, 'lengkap dengan i\'rab, akar kata, dan penanda tambahan penerjemah.'],
+    [40, 45, 'Santri, guru, dan peneliti bisa belajar langsung dari ayat.'],
+    [45, 50, 'Purwarupanya sudah berjalan untuk 21 surah.'],
+    [50, 55, 'Saya ingin menuntaskannya untuk 30 juz, divalidasi para ahli.'],
+    [55, 60.1, 'Mari dukung wakaf ilmu ini. Coba korpusnya di tautan berikut.'],
+  ];
+
+  window.render = (t) => {
+    // 0-5: kalimat pembuka
+    $('kait').style.opacity = muncul(t, 0.2, 1.0, 4.6, 5.2);
+    $('kait').style.transform = `translateY(${antara(t, 0.2, 1.2, 24, 0)}px)`;
+
+    // Bingkai ponsel: 5-15 terjemahan paralel, 25-40 fitur
+    const hp = Math.max(muncul(t, 5.0, 5.8, 14.6, 15.2), muncul(t, 25.0, 25.8, 39.6, 40.2));
+    $('hp').style.opacity = hp;
+    $('hp').style.transform = `scale(${0.94 + 0.06 * hp})`;
+
+    // 5-15: zoom ke terjemahan Kemenag, lalu geser ke A. Hassan
+    const gp = $('g-paralel');
+    gp.style.opacity = t < 20 ? 1 : 0;
+    // Perbesaran 1,12 menjaga seluruh lebar baris terjemahan tetap terlihat.
+    let s = antara(t, 6.2, 8.2, 1, 1.08), fy = antara(t, 6.2, 8.2, 960, 965);
+    fy = antara(t, 11.6, 13.0, fy, 1660);
+    kamera(gp, s, 540, fy);
+    $('s-kemenag').style.opacity = muncul(t, 8.4, 9.0, 11.4, 11.9);
+    $('c-kemenag').style.opacity = muncul(t, 8.8, 9.4, 11.4, 11.9);
+    $('s-hassan').style.opacity = muncul(t, 13.0, 13.5, 14.5, 15.0);
+    $('c-hassan').style.opacity = muncul(t, 13.2, 13.7, 14.5, 15.0);
+
+    // 15-25: perbandingan tiga terjemahan
+    $('banding').style.opacity = muncul(t, 15.2, 15.8, 24.5, 25.1);
+    [['b1', 16.0], ['b2', 17.4], ['b3', 18.8], ['b4', 20.6]].forEach(([id, a]) => {
+      const o = muncul(t, a, a + 0.6);
+      $(id).style.opacity = o;
+      $(id).style.transform = `translateX(${(1 - o) * 30}px)`;
+    });
+
+    // 25-40: fitur, berganti tiap 5 detik
+    const lapis = [['g-baca', 25, 30.4, 1.12, 540, 1060], ['g-tree', 30, 35.4, 1.0, 540, 960], ['g-sisipan', 35, 40.4, 1.08, 540, 1150]];
+    lapis.forEach(([id, a, b, sz, x, y]) => {
+      const el = $(id);
+      el.style.opacity = t >= 20 ? muncul(t, a, a + 0.5, b - 0.5, b) : 0;
+      kamera(el, antara(t, a, b, sz, sz * 1.06), x, y);
+    });
+    const nama = t < 30 ? 'Baca per kata dan i\'rab' : t < 35 ? 'Treebank: hubungan antarkata' : 'Peta sisipan penerjemah';
+    $('lbl').textContent = nama;
+    $('lbl').style.opacity = t >= 25 && t < 40 ? Math.min(muncul(t, 25.3, 25.9), 1 - halus((t - 39.4) / 0.6)) : 0;
+
+    // 40-50: angka capaian
+    $('angka').style.opacity = muncul(t, 40.2, 40.8, 49.5, 50.1);
+    const hitung = (id, n) => { $(id).textContent = Math.round(n * halus((t - 41) / 2.2)); };
+    hitung('n1', 21); hitung('n2', 143); hitung('n3', 660);
+
+    // 50-60: ajakan dan kode QR
+    $('akhir').style.opacity = muncul(t, 50.2, 50.9);
+    $('akhir').style.transform = `translateY(${antara(t, 50.2, 51.2, 20, 0)}px)`;
+
+    // Subtitel
+    const sub = SUBTITEL.find(([a, b]) => t >= a && t < b);
+    $('teks').textContent = sub ? sub[2] : '';
+  };
+  window.render(0);
+</script>
+</body>
+</html>

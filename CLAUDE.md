@@ -3,7 +3,7 @@
 Academic research platform for Quranic corpus linguistics with Indonesian translations. Production: https://korpus-quran-prototipe.muhalbi22.workers.dev/ (deployed from `main`).
 
 - Architecture: `docs/ARCHITECTURE.md`. Roadmap: `docs/ROADMAP.md`.
-- AI employee organization: `docs/organization/AGENTS.md` (8 core agents in `.claude/agents/` plus 12 specialist helpers). The main session acts as Chief AI Officer and follows `docs/organization/WORKFLOW.md`; subagents cannot launch other subagents.
+- AI employee organization: `docs/organization/AGENTS.md` (8 core agents in `.claude/agents/` plus 14 specialist helpers). The main session acts as Chief AI Officer and follows `docs/organization/WORKFLOW.md`; subagents cannot launch other subagents.
 - Use the minimum set of agents for a task; run them in parallel only when they do not touch the same files.
 
 ## Integrity rules (always)

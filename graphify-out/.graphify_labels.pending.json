@@ -1,8 +1,9 @@
 {
-  "1": "V_FATIHAH verses",
+  "0": "baca() tab",
+  "1": "SURAHS",
   "2": "3. Brief desain untuk situs kita",
   "5": "buat-corpus.js",
-  "6": "esc",
+  "6": "renderView",
   "7": "pulihkan-tanzil.js",
   "8": "Findings",
   "9": "Perbandingan anotasi QS 97–113 dengan Quranic Arabic Corpus (QAC)",
@@ -47,5 +48,14 @@
   "48": "cek-sebelum-tayang.sh",
   "49": "pasang-muhammadiyah.js",
   "50": "pencari-pendanaan.md",
-  "51": "pengampu-terjemahan-muhammadiyah.md"
+  "51": "pengampu-terjemahan-muhammadiyah.md",
+  "52": "para() tab",
+  "53": "pasang-hassan.js",
+  "54": "esc",
+  "55": "Formal vs dynamic equivalence labeling (Lab label)",
+  "56": "DIS (contextual meaning entries)",
+  "57": "pembuat-demo.md",
+  "58": "video-demo/README.md",
+  "59": "buat-suara.py",
+  "60": "labStatsHtml"
 }
