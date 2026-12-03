@@ -11,3 +11,20 @@ Teks Arab di video hanya berasal dari tangkapan layar situs; tidak ada teks Arab
 
 Adegan, teks layar, dan subtitel ada di `animasi.html` (fungsi `render(t)`, t dalam detik).
 Video dibuat tanpa suara; narasi bisa ditambahkan sendiri. Jangan meng-commit video atau bingkai.
+
+## Video Reels/TikTok bersuara
+
+Video perkenalan sekitar 60 detik dengan narasi suara bahasa Indonesia, subtitel yang menyala per kata,
+dan empat fitur unggulan (terjemahan paralel, treebank, peta sisipan, asisten korpus).
+
+1. Rekam tangkapan layar seperti di atas, lalu rekam satu jawaban asli asisten dari situs
+   (memakai satu permintaan Workers AI):
+   `node tools/video-demo/rekam-chat.js https://korpus-quran-prototipe.muhalbi22.workers.dev/ /folder/kerja/layar`
+2. Buat suara dari `narasi.json` dengan Piper (mesin suara luring):
+   `pip install piper-tts`, unduh `id_ID-news_tts-medium.onnx` dan `.onnx.json` dari
+   huggingface.co/rhasspy/piper-voices (id/id_ID/news_tts/medium), lalu
+   `python3 tools/video-demo/buat-suara.py id_ID-news_tts-medium.onnx /folder/kerja/suara 0.85`
+3. Buat video: `node tools/video-demo/buat-reels.js /folder/kerja/layar /folder/kerja/suara /folder/kerja/reels.mp4`
+
+Ubah kalimat narasi dan subtitel di `narasi.json`; waktu adegan mengikuti panjang suara secara otomatis.
+Setiap angka dan klaim di narasi harus terverifikasi (catatan sumber ada di `narasi.json`).

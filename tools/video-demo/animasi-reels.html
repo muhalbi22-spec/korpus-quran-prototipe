@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=540">
+<title>Reels perkenalan korpus</title>
+<!--
+  Video perkenalan gaya Reels/TikTok (vertikal 1080 x 1920) yang diselaraskan dengan narasi suara.
+  Waktu tiap adegan dibaca dari linimasa.json (hasil buat-suara.py) lewat window.setLinimasa().
+  Teks Arab hanya tampil lewat tangkapan layar situs; tidak ada teks Arab yang diketik di sini.
+-->
+<style>
+  :root{--hijau:#18332a;--hijau2:#24493b;--gading:#f6f1e6;--emas:#e0b858;--emas2:#f6e4b4;--tinta:#1d2520;--abu:#b9c7bf}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:540px;height:960px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:var(--gading)}
+  body{background:radial-gradient(circle at 30% 15%,#2e5a48 0,var(--hijau) 55%,#0f2119 100%)}
+  .pola{position:absolute;inset:-40px;opacity:.06;background-image:radial-gradient(circle at 1px 1px,var(--emas) 1.2px,transparent 0);background-size:24px 24px}
+  .adegan{position:absolute;inset:0;opacity:0;will-change:transform,opacity}
+  #maju{position:absolute;left:0;top:0;height:6px;background:var(--emas);z-index:5}
+  .kicker{font-size:16px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--emas)}
+  .besar{font-size:50px;line-height:1.08;font-weight:800;letter-spacing:-1px}
+  .besar span{color:var(--emas)}
+  .tengah{display:flex;flex-direction:column;justify-content:center;padding:0 40px 120px;gap:18px}
+  .cincin{position:absolute;border:2px solid var(--emas);border-radius:50%;opacity:.25}
+  .kartu-angka{background:rgba(246,241,230,.08);border:1.5px solid rgba(224,184,88,.45);border-radius:22px;padding:20px 22px}
+  .kartu-angka .n{font-size:64px;font-weight:800;color:var(--emas);line-height:1}
+  .kartu-angka .k{font-size:20px;font-weight:600;margin-top:6px}
+  .sumber{font-size:12.5px;color:var(--abu)}
+  .cap{display:inline-block;border:4px solid #e0605a;color:#ffb3ae;font-weight:900;font-size:38px;letter-spacing:2px;padding:6px 16px;border-radius:12px;transform-origin:center}
+  .lencana-no{display:inline-flex;align-items:center;gap:12px;font-size:26px;font-weight:800}
+  .lencana-no b{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--emas);color:var(--tinta);font-size:24px}
+  #judul-fitur{position:absolute;left:30px;right:30px;top:40px;opacity:0}
+  #judul-fitur .sub{font-size:15px;color:var(--abu);margin-top:6px;font-weight:500}
+  #hp{position:absolute;left:80px;top:150px;width:380px;height:676px;border-radius:30px;overflow:hidden;background:#fff;border:7px solid #0c1914;box-shadow:0 24px 60px rgba(0,0,0,.55);opacity:0}
+  .geser{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;opacity:0}
+  .geser img{position:absolute;left:0;top:0;width:1080px;height:1920px}
+  .sorot{position:absolute;border:8px solid var(--emas);border-radius:24px;background:rgba(224,184,88,.14);opacity:0}
+  .gelembung{position:absolute;left:34px;right:34px;background:var(--emas2);color:var(--tinta);border-radius:16px;padding:12px 16px;font-size:17px;font-weight:700;line-height:1.3;box-shadow:0 10px 30px rgba(0,0,0,.4);opacity:0}
+  .gelembung small{display:block;font-weight:500;font-size:14px;color:#5a4612;margin-top:2px}
+  .chip{display:inline-block;background:var(--emas2);color:#4a3300;font-weight:700;font-size:15px;padding:7px 14px;border-radius:999px}
+  .trio{display:flex;gap:14px}
+  .trio .kartu-angka{flex:1;padding:16px 12px;text-align:center}
+  .trio .n{font-size:46px}
+  .trio .k{font-size:16px}
+  #ajakan{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px;padding:0 36px 130px}
+  #ajakan .qr{width:200px;height:200px;border-radius:18px;background:#fff;padding:9px}
+  #ajakan .url{font-size:15px;font-weight:700;color:var(--emas2);word-break:break-all}
+  #ajakan .nama{font-size:15px;color:var(--abu)}
+  #teks{position:absolute;left:20px;right:20px;bottom:24px;min-height:96px;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(8,18,13,.84);border-radius:18px;padding:12px 18px;font-size:20px;line-height:1.35;font-weight:700;color:rgba(255,255,255,.38);z-index:4}
+  #teks .on{color:#fff}
+</style>
+</head>
+<body>
+<div class="pola"></div>
+<div id="maju"></div>
+
+<div class="adegan tengah" id="a-kait">
+  <div class="cincin" id="c1" style="width:420px;height:420px;left:60px;top:150px"></div>
+  <div class="cincin" id="c2" style="width:300px;height:300px;left:120px;top:210px"></div>
+  <div class="kicker">Indonesia</div>
+  <div class="besar">Penduduk Muslim <span>terbesar</span> di dunia.</div>
+</div>
+
+<div class="adegan tengah" id="a-angka">
+  <div class="kartu-angka" id="ka1"><div class="n"><span id="n-pes">0</span>+</div><div class="k">pondok pesantren</div></div>
+  <div class="kartu-angka" id="ka2"><div class="n">Ke-2</div><div class="k">di dunia untuk jumlah perguruan tinggi</div></div>
+  <div class="sumber" id="sum1">Sumber: Kemenag (4 Oktober 2025: 42.391 pesantren); Statista 2023, dikutip NU Online.</div>
+</div>
+
+<div class="adegan tengah" id="a-masalah">
+  <div class="kicker">Namun, sepengetahuan kami</div>
+  <div class="besar" style="font-size:40px">Korpus linguistik Al-Qur'an berbahasa Indonesia yang <span>terbuka</span> dan <span>beranotasi per kata</span></div>
+  <div><span class="cap" id="cap">BELUM TERSEDIA</span></div>
+</div>
+
+<div id="judul-fitur"><div id="jf-isi"></div><div class="sub" id="jf-sub"></div></div>
+<div id="hp">
+  <div class="geser" id="g-baca"><img data-f="adegan-baca.jpg" alt=""></div>
+  <div class="geser" id="g-paralel"><img data-f="adegan-paralel.jpg" alt=""><div class="sorot" id="s-kemenag" style="left:46px;top:880px;width:990px;height:168px"></div></div>
+  <div class="geser" id="g-tree"><img data-f="adegan-treebank.jpg" alt=""></div>
+  <div class="geser" id="g-sisipan"><img data-f="adegan-sisipan.jpg" alt=""></div>
+  <div class="geser" id="g-chat"><img data-f="adegan-chat.jpg" alt=""></div>
+</div>
+<div class="gelembung" id="gb-neraka" style="top:640px">"(ke dalam neraka)": tambahan penerjemah<small>Kata "neraka" tidak ada di teks Arabnya.</small></div>
+<div class="gelembung" id="gb-ai" style="top:660px">Jawaban asli asisten di situs<small>Selalu menunjuk ayat dan terjemahannya. Masih draf.</small></div>
+
+<div class="adegan tengah" id="a-status">
+  <div class="kicker">Purwarupa sudah berjalan</div>
+  <div class="trio">
+    <div class="kartu-angka"><div class="n" id="n1">0</div><div class="k">surah</div></div>
+    <div class="kartu-angka"><div class="n" id="n2">0</div><div class="k">ayat</div></div>
+    <div class="kartu-angka"><div class="n" id="n3">0</div><div class="k">kata</div></div>
+  </div>
+  <div><span class="chip">Draf, belum divalidasi ahli</span></div>
+</div>
+
+<div class="adegan" id="ajakan">
+  <div class="besar" style="font-size:44px">Mari wujudkan <span>30 juz</span>, divalidasi para ahli.</div>
+  <img class="qr" data-f="qr.png" alt="Kode QR situs korpus">
+  <div class="url">korpus-quran-prototipe.muhalbi22.workers.dev</div>
+  <div class="nama">Muhammad Albie Fathurrahman · Korpus Al-Qur'an Terjemahan Indonesia</div>
+</div>
+
+<div id="teks"></div>
+
+<script>
+  const aset = new URLSearchParams(location.search).get('aset') || '.';
+  document.querySelectorAll('img[data-f]').forEach((im) => { im.src = aset + '/' + im.dataset.f; });
+  window.siap = Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((r) => { im.onload = r; im.onerror = r; })))
+    .then(() => document.fonts.ready);
+
+  const $ = (id) => document.getElementById(id);
+  const jepit = (x) => Math.max(0, Math.min(1, x));
+  const halus = (x) => { x = jepit(x); return x * x * (3 - 2 * x); };
+  const pegas = (x) => { x = jepit(x); return 1 - Math.pow(1 - x, 3) * Math.cos(x * 4.5); };
+  const muncul = (t, a, b, c, d) => halus((t - a) / (b - a)) * (d === undefined ? 1 : 1 - halus((t - c) / (d - c)));
+  const antara = (t, a, b, x, y) => x + (y - x) * halus((t - a) / (b - a));
+
+  let L = { total: 60, bagian: [] };
+  const W = {};
+  window.setLinimasa = (data) => {
+    L = data;
+    L.bagian.forEach((b, i) => {
+      const n = L.bagian[i + 1];
+      W[b.id] = { a: b.mulai, b: b.selesai, masuk: Math.max(0, b.mulai - 0.35), keluar: n ? n.mulai - 0.1 : L.total + 1 };
+    });
+  };
+
+  const K = 380 / 1080;
+  const kamera = (el, s, fx, fy) => {
+    const sx = 190 / (K * s), sy = 338 / (K * s);
+    fx = Math.max(sx, Math.min(1080 - sx, fx)); fy = Math.max(sy, Math.min(1920 - sy, fy));
+    el.style.transform = `translate(${190 - fx * K * s}px,${338 - fy * K * s}px) scale(${K * s})`;
+  };
+  // Adegan masuk dari bawah dengan sedikit membesar, keluar dengan memudar ke atas.
+  const adegan = (el, w, t) => {
+    const i = halus((t - w.masuk) / 0.45), o = halus((t - (w.keluar - 0.35)) / 0.35);
+    el.style.opacity = i * (1 - o);
+    el.style.transform = `translateY(${(1 - i) * 40 - o * 30}px) scale(${0.96 + 0.04 * i})`;
+    return i * (1 - o);
+  };
+
+  window.render = (t) => {
+    if (!W.kait) return;
+    $('maju').style.width = (100 * jepit(t / L.total)) + '%';
+
+    adegan($('a-kait'), W.kait, t);
+    $('c1').style.transform = `scale(${0.8 + 0.25 * halus((t - 0.3) / 4)})`;
+    $('c2').style.transform = `scale(${0.7 + 0.35 * halus((t - 0.6) / 4)})`;
+
+    adegan($('a-angka'), W.angka, t);
+    $('n-pes').textContent = Math.round(42000 * halus((t - W.angka.a) / 2.2)).toLocaleString('id-ID');
+    [['ka1', 0], ['ka2', 2.4], ['sum1', 3.6]].forEach(([id, d]) => {
+      const o = halus((t - W.angka.a - d) / 0.5);
+      $(id).style.opacity = o; $(id).style.transform = `translateX(${(1 - o) * 40}px)`;
+    });
+
+    adegan($('a-masalah'), W.masalah, t);
+    const cp = jepit((t - (W.masalah.b - 2.6)) / 0.5);
+    $('cap').style.opacity = cp;
+    $('cap').style.transform = `rotate(-6deg) scale(${cp ? 2.2 - 1.2 * pegas(cp) : 2})`;
+
+    // Bingkai ponsel: dari "solusi" sampai "asisten".
+    const hpW = { masuk: W.solusi.masuk, keluar: W.asisten.keluar };
+    const ho = adegan($('hp'), hpW, t);
+    $('judul-fitur').style.opacity = ho;
+
+    const fitur = [
+      ['solusi', 'Korpus Al-Qur\'an Terjemahan Indonesia', 'Per kata: teks Arab, terjemahan, i\'rab, akar kata'],
+      ['paralel', '<span class="lencana-no"><b>1</b>Terjemahan paralel</span>', 'Kemenag, NU Online, QuranMu, A. Hassan, Tarjamah Tafsiriyah'],
+      ['treebank', '<span class="lencana-no"><b>2</b>Treebank</span>', 'Peta hubungan tata bahasa antarkata'],
+      ['sisipan', '<span class="lencana-no"><b>3</b>Peta sisipan</span>', 'Tambahan penerjemah ditandai dan dihitung'],
+      ['asisten', '<span class="lencana-no"><b>4</b>Asisten korpus (AI)</span>', 'Terus dikembangkan, selalu dengan rujukan ayat'],
+    ];
+    const aktif = fitur.find(([id]) => t >= W[id].masuk && t < W[id].keluar) || (t < W.solusi.masuk ? fitur[0] : fitur[4]);
+    if ($('jf-isi').dataset.id !== aktif[0]) {
+      $('jf-isi').dataset.id = aktif[0];
+      $('jf-isi').innerHTML = aktif[0] === 'solusi' ? `<div class="besar" style="font-size:30px">${aktif[1]}</div>` : aktif[1];
+      $('jf-sub').textContent = aktif[2];
+    }
+
+    const lapis = (id, a, b) => { $(id).style.opacity = muncul(t, a, a + 0.4, b - 0.4, b); };
+    lapis('g-baca', W.solusi.masuk, W.paralel.masuk + 0.4);
+    kamera($('g-baca'), antara(t, W.solusi.a, W.solusi.b, 1.0, 1.1), 540, 900);
+    lapis('g-paralel', W.paralel.masuk, W.treebank.masuk + 0.4);
+    kamera($('g-paralel'), 1.0, 540, antara(t, W.paralel.a, W.paralel.b, 760, 1500));
+    lapis('g-tree', W.treebank.masuk, W.sisipan.masuk + 0.4);
+    kamera($('g-tree'), antara(t, W.treebank.a, W.treebank.b, 1.0, 1.18), 540, 960);
+    // Peta sisipan: dulu sorot "(ke dalam neraka)" di terjemahan paralel, lalu statistik sisipan.
+    const ts = W.sisipan.a + 3.6;
+    const gp2 = t >= W.sisipan.masuk && t < W.sisipan.keluar;
+    if (gp2) {
+      $('g-paralel').style.opacity = muncul(t, W.sisipan.masuk, W.sisipan.masuk + 0.4, ts - 0.3, ts + 0.1);
+      kamera($('g-paralel'), antara(t, W.sisipan.a, W.sisipan.a + 1.2, 1.0, 1.06), 540, 965);
+    }
+    $('s-kemenag').style.opacity = gp2 ? muncul(t, W.sisipan.a + 1.0, W.sisipan.a + 1.5, ts - 0.4, ts) : 0;
+    $('gb-neraka').style.opacity = muncul(t, W.sisipan.a + 1.3, W.sisipan.a + 1.8, ts - 0.4, ts);
+    lapis('g-sisipan', ts - 0.2, W.asisten.masuk + 0.4);
+    kamera($('g-sisipan'), 1.05, 540, antara(t, ts, W.sisipan.b, 1000, 1250));
+    lapis('g-chat', W.asisten.masuk, W.asisten.keluar + 0.4);
+    kamera($('g-chat'), 1.0, 540, antara(t, W.asisten.a, W.asisten.b, 640, 900));
+    $('gb-ai').style.opacity = muncul(t, W.asisten.a + 2.0, W.asisten.a + 2.5, W.asisten.keluar - 0.6, W.asisten.keluar - 0.2);
+
+    adegan($('a-status'), W.status, t);
+    const hit = (id, n) => { $(id).textContent = Math.round(n * halus((t - W.status.a) / 2)); };
+    hit('n1', 21); hit('n2', 143); hit('n3', 660);
+
+    adegan($('ajakan'), W.ajakan, t);
+
+    // Subtitel: kata menyala seiring narasi.
+    const sub = L.bagian.find((b) => t >= b.mulai - 0.2 && t < b.selesai + 0.3);
+    if (!sub) { $('teks').innerHTML = ''; $('teks').style.opacity = 0; return; }
+    $('teks').style.opacity = 1;
+    const kata = sub.teks.split(' ');
+    const p = jepit((t - sub.mulai) / Math.max(0.5, sub.selesai - sub.mulai));
+    const nyala = Math.ceil(p * kata.length);
+    // Dibungkus satu div agar spasi dan pindah baris tetap berlaku di dalam kotak flex.
+    $('teks').innerHTML = '<div>' + kata.map((k, i) => `<span class="${i < nyala ? 'on' : ''}">${k.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</span>`).join(' ') + '</div>';
+  };
+</script>
+</body>
+</html>

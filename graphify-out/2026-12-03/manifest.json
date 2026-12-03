@@ -132,9 +132,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1796247582.1094291,
-    "seen": 1796247636.013012,
-    "ast_hash": "503545bb748b2287e7aa5b526eff242d",
+    "mtime": 1796298856.0476658,
+    "seen": 1796298875.2360163,
+    "ast_hash": "7f054cd76c3f2e0da3d1d588d24a5c88",
     "semantic_hash": ""
   },
   "docs/tinjauan-qs97-113/README.md": {
@@ -330,9 +330,9 @@
     "semantic_hash": ""
   },
   "docs/organization/AGENTS.md": {
-    "mtime": 1796247624.5543315,
-    "seen": 1796247636.0130706,
-    "ast_hash": "7c0911e6e29f72416022d3c4f7c8addc",
+    "mtime": 1796298856.0217671,
+    "seen": 1796298875.236035,
+    "ast_hash": "620e4b8ff152f0c9a2062f111817e0bf",
     "semantic_hash": ""
   },
   "docs/organization/WORKFLOW.md": {
@@ -417,6 +417,36 @@
     "mtime": 1796247582.1054292,
     "seen": 1796247636.012995,
     "ast_hash": "7ba6efcb6037def7db6fecb9cd563620",
+    "semantic_hash": ""
+  },
+  "tools/video-demo/buat-video.js": {
+    "mtime": 1796298457.0716422,
+    "seen": 1796298875.235975,
+    "ast_hash": "43e7444c43f90fded8a75da5bd3931e6",
+    "semantic_hash": ""
+  },
+  "tools/video-demo/rekam-layar.js": {
+    "mtime": 1796298350.570136,
+    "seen": 1796298875.2359774,
+    "ast_hash": "56d5b43b1427daeb1f547efd3086c31e",
+    "semantic_hash": ""
+  },
+  ".claude/agents/pembuat-demo.md": {
+    "mtime": 1796298848.3596654,
+    "seen": 1796298875.2359953,
+    "ast_hash": "a6237f1c92e56c150eda2bd3fcdc7530",
+    "semantic_hash": ""
+  },
+  "tools/video-demo/README.md": {
+    "mtime": 1796298856.003666,
+    "seen": 1796298875.2360468,
+    "ast_hash": "7318c8f799da6fc24d0f5b3764edfc64",
+    "semantic_hash": ""
+  },
+  "tools/video-demo/animasi.html": {
+    "mtime": 1796298665.8006504,
+    "seen": 1796298875.236048,
+    "ast_hash": "6aa064c71083e5dd700eb59395e37b47",
     "semantic_hash": ""
   }
 }

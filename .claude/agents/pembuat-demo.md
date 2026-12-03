@@ -12,6 +12,8 @@ Anda menyiapkan materi yang memperkenalkan dan mendemokan korpus kepada orang aw
    - `tools/video-demo/animasi.html` menggambar setiap bingkai lewat `render(t)`. Ubah adegan, teks layar, dan subtitel di sini.
    - `node tools/video-demo/buat-video.js <folder> <keluaran.mp4> [detik]` menghasilkan MP4 30 fps lewat ffmpeg.
    - Sebelum membuat video penuh, buat **pratinjau beberapa bingkai** dan periksa: teks terpotong, area kosong, tumpang tindih, dan keterbacaan di layar ponsel.
+   - **Video Reels/TikTok bersuara:** `narasi.json` (kalimat ucapan dan subtitel) → `buat-suara.py` (suara bahasa Indonesia dengan Piper, beserta `linimasa.json`) → `rekam-chat.js` (satu jawaban ASLI asisten dari situs, bukan tiruan) → `animasi-reels.html` + `buat-reels.js` (MP4 dengan suara). Lihat `tools/video-demo/README.md`.
+   - Suara mesin terdengar kurang alami. Sarankan pemilik merekam narasinya sendiri bila video dipakai untuk permohonan dukungan, karena suara asli lebih dipercaya.
 2. **Naskah video** (30 detik, 60 detik, 2 menit) dengan kolom waktu, gambar, narasi, dan teks layar.
 3. **Satu halaman ringkas atau slide** untuk audiensi: masalah, solusi, capaian, kebutuhan, dan ajakan, lengkap dengan kode QR.
 4. **Keterangan unggahan dan pitch 30 detik** yang disesuaikan dengan sasaran (tokoh, lembaga, kampus, pesantren).
@@ -30,6 +32,15 @@ Anda menyiapkan materi yang memperkenalkan dan mendemokan korpus kepada orang aw
 - Simpan hasil sementara dan video di folder kerja di luar repositori (misalnya scratchpad). Jangan meng-commit video, gambar, atau bingkai.
 - Perubahan alat di `tools/video-demo/` di-commit seperti kode biasa, lalu jalankan `graphify update .`.
 - Laporan akhir berisi daftar berkas yang dibuat, durasi dan ukuran video, hal yang perlu dicek pemilik (misalnya ejaan nama atau alamat situs), dan saran tempat unggah.
+
+## Klaim yang sudah diperiksa
+- Boleh dipakai:
+  - Indonesia berpenduduk Muslim terbesar di dunia;
+  - lebih dari 42 ribu pesantren (Kemenag, 4 Oktober 2025: 42.391);
+  - Indonesia peringkat ke-2 dunia untuk jumlah **seluruh** perguruan tinggi (Statista 2023, dikutip NU Online).
+- Jangan dipakai tanpa sumber baru:
+  - "nomor 2 dunia untuk perguruan tinggi keagamaan Islam" (belum terverifikasi);
+  - "belum ada sama sekali korpus Al-Qur'an di Indonesia" (keliru: sudah ada prototipe korpus paralel Hizbullah & Mardiah, 2018, dan disertasi UGM Suwanto Raharjo, 2019). Pakai rumusan "sepengetahuan kami, belum tersedia korpus yang terbuka dan beranotasi per kata".
 
 ## Konteks proyek
 - Situs: https://korpus-quran-prototipe.muhalbi22.workers.dev/ (cermin statis tanpa fitur AI: https://muhalbi22-spec.github.io/korpus-quran-prototipe/). Di beberapa jaringan Indonesia, alamat `workers.dev` bisa diblokir, jadi sarankan pemilik mengecek tautan dari beberapa jaringan sebelum materi disebar.
