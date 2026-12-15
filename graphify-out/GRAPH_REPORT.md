@@ -1,17 +1,17 @@
-# Graph Report - korpus-quran-prototipe  (2026-12-03)
+# Graph Report - korpus-quran-prototipe  (2026-12-15)
 
 ## Corpus Check
-- 76 files · ~234,277 words
+- 77 files · ~235,054 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .jsonc 1)
+- Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .jsonc 1)
 
 ## Summary
-- 530 nodes · 743 edges · 61 communities (41 shown, 20 thin omitted)
+- 538 nodes · 751 edges · 62 communities (43 shown, 19 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 27 edges (avg confidence: 0.9)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7c6c78b6`
+- Built from commit: `0a04d5ee`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -49,7 +49,7 @@
 - AI employee organization
 - Tinjauan Fathur: QS 1, 2:1–6, 96, 114 dan 15 masalah konsistensi
 - qa-engineer.md
-- Data sources and licences
+- Korpus Al-Qur'an Terjemahan Indonesia (purwarupa)
 - audit-2026-11/README.md
 - tinjauan-21-surah/README.md
 - simpan-dan-cadangkan.sh
@@ -64,7 +64,8 @@
 - pembuat-demo.md
 - video-demo/README.md
 - buat-suara.py
-- labStatsHtml
+- document click handler (event delegation)
+- tafsirBlock
 
 ## God Nodes (most connected - your core abstractions)
 1. `esc()` - 33 edges
@@ -98,11 +99,11 @@
 - **Tab renderers dispatched by renderView** — index_renderview, index_baca, index_tree, index_akar, index_para, index_sisipan, index_makna, index_graf, index_cari, index_lab, index_ai, index_pedoman [EXTRACTED 1.00]
 - **AI experiments routed through Cloudflare Worker** — index_semsearch, index_labrun, index_cloudflare_worker_api, worker_cari, worker_labelpadanan, index_ai_usage_limits [INFERRED 0.85]
 
-## Communities (61 total, 20 thin omitted)
+## Communities (62 total, 19 thin omitted)
 
 ### Community 0 - "baca() tab"
-Cohesion: 0.21
-Nodes (12): ayatChips(), baca() tab, detail(), KASUS (i'rab case table), kasusLabel(), kemenagHtml(), legend(), Mabni with i'rab position (mahall) (+4 more)
+Cohesion: 0.23
+Nodes (10): ayatChips(), detail(), KASUS (i'rab case table), kasusLabel(), legend(), Mabni with i'rab position (mahall), POSISI (mabni position labels), svgTree() (+2 more)
 
 ### Community 1 - "SURAHS"
 Cohesion: 0.11
@@ -125,8 +126,8 @@ Cohesion: 0.14
 Nodes (12): akar, akhir, awal, D, DIS, fs, hakCipta, html (+4 more)
 
 ### Community 6 - "renderView"
-Cohesion: 0.16
-Nodes (18): akar() tab, document change handler, document click handler (event delegation), cur(), document keydown handler, lab() tab, labBadge(), labCsv() (+10 more)
+Cohesion: 0.25
+Nodes (9): akar() tab, cur(), document keydown handler, renderTabs(), renderView(), sisInfo(), sisPilih(), state (UI state) (+1 more)
 
 ### Community 7 - "pulihkan-tanzil.js"
 Cohesion: 0.10
@@ -228,6 +229,10 @@ Nodes (4): A. Tugas 1: keputusan per ayat, B. Tugas 2: kebijakan baku, C. Tindak
 Cohesion: 0.50
 Nodes (3): Non-negotiable integrity rules, Project context (read first), Responsibilities
 
+### Community 44 - "Korpus Al-Qur'an Terjemahan Indonesia (purwarupa)"
+Cohesion: 0.18
+Nodes (9): Data sources and licences, Tanzil copyright notice (reproduced as required), Cakupan saat ini, English summary, Korpus Al-Qur'an Terjemahan Indonesia (purwarupa), Lisensi, Menjalankan dan memeriksa, Struktur repositori (+1 more)
+
 ### Community 49 - "pasang-muhammadiyah.js"
 Cohesion: 0.18
 Nodes (15): akar, ambil(), bacaData(), BERKAS_HTML, BERKAS_SUMBER, blok(), BULAN, dekode() (+7 more)
@@ -237,51 +242,55 @@ Cohesion: 0.29
 Nodes (6): Aturan yang tidak boleh dilanggar, Cara kerja, Format laporan, Kategori yang wajib ditinjau, Konteks proyek, Profil pemilik (baca dulu)
 
 ### Community 52 - "para() tab"
-Cohesion: 0.17
-Nodes (15): KEMENAG translation table, KEMENAG_PADANAN, KEMENAG_SUMBER, Qur'an Kemenag (LPMQ) translation, kemenagNotes(), kemenagOf(), labPrefill(), normTeks() (+7 more)
+Cohesion: 0.21
+Nodes (13): baca() tab, KEMENAG translation table, KEMENAG_SUMBER, Qur'an Kemenag (LPMQ) translation, kemenagHtml(), kemenagNotes(), kemenagOf(), NU translation table (+5 more)
 
 ### Community 53 - "pasang-hassan.js"
 Cohesion: 0.05
 Nodes (36): a, akar, b, baru, BERKAS_HTML, BERKAS_SUMBER, fs, html (+28 more)
 
 ### Community 54 - "esc"
-Cohesion: 0.24
+Cohesion: 0.26
 Nodes (12): cari() tab, cariResults(), esc(), graf() tab, grafList(), grafPilih(), grafSide(), grafSvg() (+4 more)
 
 ### Community 55 - "Formal vs dynamic equivalence labeling (Lab label)"
-Cohesion: 0.29
-Nodes (6): ai() tab, Cloudflare Worker API (/api/cari, /api/label, /api/status), labRun(), PLAN (AI roadmap), planCard(), lab-prompt toggle handler
+Cohesion: 0.24
+Nodes (8): ai() tab, Cloudflare Worker API (/api/cari, /api/label, /api/status), labRun(), paintSem(), PLAN (AI roadmap), planCard(), semSearch(), lab-prompt toggle handler
 
 ### Community 56 - "DIS (contextual meaning entries)"
 Cohesion: 0.22
-Nodes (8): DIS (contextual meaning entries), disCard(), makna() tab, Tafsir Al-Mishbah (M. Quraish Shihab), TAFSIR_MISBAH summaries, TAFSIR_SUMBER, tafsirBlock(), Theological terms (rahmat, taqwa, kufr, rizq) of prior master's research
+Nodes (8): DIS (contextual meaning entries), disCard(), KEMENAG_PADANAN, lab() tab, labPrefill(), makna() tab, normTeks(), Theological terms (rahmat, taqwa, kufr, rizq) of prior master's research
 
 ### Community 57 - "pembuat-demo.md"
 Cohesion: 0.33
 Nodes (5): Aturan isi, Cara kerja, Klaim yang sudah diperiksa, Konteks proyek, Yang bisa Anda buat
 
-### Community 60 - "labStatsHtml"
+### Community 60 - "document click handler (event delegation)"
+Cohesion: 0.20
+Nodes (12): Agreement metrics: accuracy, Cohen's kappa, recall/F1 for dinamis, Always-'formal' baseline comparator, document change handler, document click handler (event delegation), LAB_NAMA (SEA-LION v4, Gemma 4), labBadge(), labCsv(), labDownload() (+4 more)
+
+### Community 61 - "tafsirBlock"
 Cohesion: 0.50
-Nodes (5): Agreement metrics: accuracy, Cohen's kappa, recall/F1 for dinamis, Always-'formal' baseline comparator, LAB_NAMA (SEA-LION v4, Gemma 4), labMetrics(), labStatsHtml()
+Nodes (4): Tafsir Al-Mishbah (M. Quraish Shihab), TAFSIR_MISBAH summaries, TAFSIR_SUMBER, tafsirBlock()
 
 ## Knowledge Gaps
 - **8 isolated node(s):** `grafCache`, `UNA() -una suffix segment helper`, `Indonesian mushaf verse numbering (basmalah = 1:1 only)`, `KEMENAG_SUMBER`, `NU_SUMBER` (+3 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 288 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 293 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **19 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Clean / positive` connect `Worker AI Cloudflare` to `pulihkan-tanzil.js`?**
-  _High betweenness centrality (0.173) - this node is a cross-community bridge._
+  _High betweenness centrality (0.168) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `labelPadanan()` (e.g. with `High` and `labRun()`) actually correct?**
   _`labelPadanan()` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `grafCache`, `UNA() -una suffix segment helper`, `Indonesian mushaf verse numbering (basmalah = 1:1 only)` to the rest of the system?**
   _8 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `SURAHS` be split into smaller, more focused modules?**
-  _Cohesion score 0.11088709677419355 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10606060606060606 - nodes in this community are weakly interconnected._
 - **Why does `q()` connect `pulihkan-tanzil.js` to `Worker AI Cloudflare`?**
-  _High betweenness centrality (0.172) - this node is a cross-community bridge._
+  _High betweenness centrality (0.167) - this node is a cross-community bridge._
 - **Should `Worker AI Cloudflare` be split into smaller, more focused modules?**
   _Cohesion score 0.07130333138515488 - nodes in this community are weakly interconnected._
 - **Should `buat-corpus.js` be split into smaller, more focused modules?**
