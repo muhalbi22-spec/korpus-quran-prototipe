@@ -34,7 +34,8 @@
 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1F3B2F">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light only">
 <title>Prototipe Korpus Al-Qur’an Terjemahan Indonesia: Al-Fātiḥah, Al-Baqarah 1–6, Al-‘Alaq, dan Al-Qadr sampai An-Nās</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,18 +43,19 @@
 <style>
 /* ==========================================================================
    Sistem desain Korpus Al-Qur'an Terjemahan Indonesia (lihat docs/design/SYSTEM.md)
-   Satu lapisan token: :root (terang) + satu blok gelap (prefers-color-scheme).
+   Satu tema saja: terang, putih bersih. Tidak ada mode gelap; situs tetap terang
+   walau perangkat memakai mode gelap (color-scheme: light only).
    Warna kasus (--rafa --nashb --jarr --jazm --mabni --tree) bermakna gramatikal dan TIDAK diubah.
    ========================================================================== */
 :root{
-  color-scheme:light;
-  /* Permukaan dan teks: kertas gading */
-  --paper:#F6F1E6; --surface:#FFFDF8; --soft:#EFE8D8;
+  color-scheme:light only;
+  /* Permukaan dan teks: putih bersih, abu-abu netral */
+  --paper:#FFFFFF; --surface:#FFFFFF; --soft:#F3F4F6;
   --ink:#1C2420; --ink2:#4D5650;
-  --line:#DED4BF;          /* pemisah dekoratif saja */
-  --line-strong:#8F8266;   /* batas kontrol dan chip interaktif, >= 3:1 (WCAG 1.4.11) */
-  /* Merek: hijau hutan, hanya untuk chrome (kepala, tab aktif, tombol utama) */
-  --brand:#1F3B2F; --brand-on:#F6F1E6; --brand-text:#1F3B2F; --brand-tint:#E4ECE6; --brand-line:#1F3B2F;
+  --line:#E3E5E8;          /* pemisah dekoratif saja */
+  --line-strong:#7B828C;   /* batas kontrol dan chip interaktif, >= 3:1 (WCAG 1.4.11) */
+  /* Merek: hijau hutan sebagai aksen (judul, tab aktif, tombol utama, fokus), bukan blok latar besar */
+  --brand:#1F3B2F; --brand-on:#FFFFFF; --brand-text:#1F3B2F; --brand-tint:#E4ECE6; --brand-line:#1F3B2F;
   /* Emas redup: ornamen dan label kecil */
   --gold:#A8873A; --gold-ink:#6E5520;
   /* Status draf / peringatan */
@@ -72,7 +74,7 @@
   /* Lencana rencana dan label Lab */
   --plan-bg:#E8EEFB; --plan-line:#B8C7EE; --plan-ink:#1F3A7A;
   --lab-din-bg:#E3F4EC; --lab-din-ink:#11573F; --lab-tp-bg:#EEF0F3; --lab-tp-ink:#4A5A70;
-  --fn:#B42318; --code-bg:#1C2420; --code-ink:#ECE7DA;
+  --fn:#B42318; --code-bg:#F5F6F7; --code-ink:#1C2420;
   /* Huruf */
   --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
   --serif:var(--sans);
@@ -91,28 +93,6 @@
   --sh-2:0 8px 24px -12px rgb(30 36 32/.25);
   /* Ukuran chrome lengket (diisi JS) */
   --tabs-h:56px; --ctx-h:0px;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    color-scheme:dark;
-    --paper:#0F1512; --surface:#161E1A; --soft:#1D2722;
-    --ink:#ECE7DA; --ink2:#B3B9AE;
-    --line:#2C3832; --line-strong:#6B7C72;
-    --brand:#1F3B2F; --brand-on:#F6F1E6; --brand-text:#A9CDB8; --brand-tint:#22312A; --brand-line:#A9CDB8;
-    --gold:#CDAE66; --gold-ink:#D9BF80;
-    --warnbg:#3D3112; --warnink:#F0D58A; --warnline:#8A6B1F;
-    --focus:#D9BF80;
-    --hl:rgba(205,174,102,.26); --hl-line:#D9BF80;
-    --rafa:#86A9FF; --nashb:#55C9A1; --jarr:#E68FC0; --mabni:#A5B3C4; --jazm:#EBA662; --tree:#93A9F6;
-    --s-ruj:#1F2D4D; --s-taf:#47213A; --s-str:#26364B; --s-bel:#3D3112;
-    --g1:#CDAE66; --g2:#B3A5D6; --g3:#6CC3D1;
-    --tb-nomina:#C3CEDD; --tb-verba:#86D28F; --tb-ajektiva:#D2A8F0; --tb-nama-diri:#6FD3E3; --tb-pronomina:#EDB874; --tb-partikel:#FF9B8F;
-    --plan-bg:#1D2A47; --plan-line:#34497C; --plan-ink:#C3D2FF;
-    --lab-din-bg:#123326; --lab-din-ink:#9EE7C6; --lab-tp-bg:#223246; --lab-tp-ink:#AFBDCD;
-    --fn:#FF9B90; --code-bg:#0A0F0C; --code-ink:#ECE7DA;
-    --sh-1:0 1px 2px rgb(0 0 0/.4);
-    --sh-2:0 10px 28px -12px rgb(0 0 0/.7);
-  }
 }
 
 /* ---------- Dasar ---------- */
@@ -154,16 +134,15 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 .trow .prov{margin-top:4px}
 
 /* ---------- Kepala halaman ringkas ---------- */
-.masthead{background:var(--brand);color:var(--brand-on);border-bottom:2px solid var(--gold)}
+.masthead{background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:inset 0 3px 0 var(--brand)}
 .mh-in{max-width:1180px;margin:0 auto;padding:10px var(--s4);display:flex;align-items:center;gap:var(--s3) var(--s4);flex-wrap:wrap}
-.callig{font-family:var(--callig);font-weight:700;font-size:1.55rem;line-height:1.7;color:var(--gold);margin:0;flex:0 0 auto;white-space:nowrap}
-@media (prefers-color-scheme: dark){.masthead .callig{color:#D9BF80}}
-.mh-title{flex:1 1 320px;min-width:0;border-left:1px solid rgba(205,174,102,.45);padding-left:var(--s4)}
-.masthead h1{color:var(--brand-on);font-size:var(--fs-md);font-weight:650}
-.masthead .sub{color:#D3DBD3;font-size:var(--fs-xs);line-height:1.5;max-width:92ch;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.callig{font-family:var(--callig);font-weight:700;font-size:1.55rem;line-height:1.7;color:var(--gold-ink);margin:0;flex:0 0 auto;white-space:nowrap}
+.mh-title{flex:1 1 320px;min-width:0;border-left:1px solid var(--line);padding-left:var(--s4)}
+.masthead h1{color:var(--brand-text);font-size:var(--fs-md);font-weight:650}
+.masthead .sub{color:var(--ink2);font-size:var(--fs-xs);line-height:1.5;max-width:92ch;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .masthead .status{flex:0 1 auto;justify-content:flex-end}
-.masthead .badge{background:rgba(246,241,230,.08);border-color:rgba(246,241,230,.4);color:#EDE8DC}
-.masthead .badge.warn{background:#F3E2B0;border-color:#F3E2B0;color:#4A3300;font-weight:600}
+.masthead .badge{background:var(--surface);border-color:var(--line-strong);color:var(--ink2)}
+.masthead .badge.warn{background:var(--warnbg);border-color:var(--warnline);color:var(--warnink);font-weight:600}
 
 /* ---------- Navigasi tab berkelompok ---------- */
 .tabs{position:sticky;top:0;z-index:20;display:flex;align-items:stretch;gap:0;overflow-x:auto;scrollbar-width:thin;
