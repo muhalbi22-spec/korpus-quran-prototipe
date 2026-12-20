@@ -5,31 +5,32 @@ Status: diterapkan di cabang `claude/desain-modern`. Palet dan huruf masih menun
 
 ## 1. Token
 
-Ada satu lapisan token di `:root` (terang) dan satu blok `@media (prefers-color-scheme: dark)`. Tidak ada `:root` lain.
-Aturan di luar blok token tidak memuat warna heksadesimal, kecuali empat warna khusus di kepala halaman (teks di atas `--brand`).
+Satu tema saja: terang, putih bersih. Ada satu lapisan token di `:root` dan tidak ada mode gelap (dihapus atas persetujuan pemilik, Desember 2026).
+`:root` memakai `color-scheme: light only` dan `<meta name="color-scheme" content="light only">`, sehingga situs tetap terang walau perangkat memakai mode gelap. `theme-color` = #FFFFFF.
+Aturan di luar blok token tidak memuat warna heksadesimal.
 
-| Token | Terang | Gelap | Pemakaian |
-|---|---|---|---|
-| `--paper` | #F6F1E6 | #0F1512 | latar halaman (gading) |
-| `--surface` | #FFFDF8 | #161E1A | kartu, panel, kontrol |
-| `--soft` | #EFE8D8 | #1D2722 | hover, kode POS, header tabel |
-| `--ink` / `--ink2` | #1C2420 / #4D5650 | #ECE7DA / #B3B9AE | teks utama / sekunder (15,6:1 dan 6,8:1 pada kertas terang) |
-| `--line` | #DED4BF | #2C3832 | pemisah dekoratif saja |
-| `--line-strong` | #8F8266 | #6B7C72 | batas input, tombol, chip (3,4–3,7:1 terang, 3,9–4,2:1 gelap; WCAG 1.4.11) |
-| `--brand` | #1F3B2F | #1F3B2F | latar chrome: kepala halaman, tombol utama (hijau hutan) |
-| `--brand-text` | #1F3B2F | #A9CDB8 | teks tab aktif, tautan, tombol garis |
-| `--brand-tint` | #E4ECE6 | #22312A | latar tab aktif, kata terpilih, opsi aktif |
-| `--gold` / `--gold-ink` | #A8873A / #6E5520 | #CDAE66 / #D9BF80 | garis ornamen / label kecil (6,9:1) |
-| `--warnbg/--warnink/--warnline` | #FFF1CC/#6B4200/#E0B84A | #3D3112/#F0D58A/#8A6B1F | lencana draf |
-| `--focus` | #1F3B2F | #D9BF80 | cincin fokus 3 px (bukan biru marfūʿ) |
-| `--link` | = `--brand-text` | = `--brand-text` | tautan bergaris bawah (bukan biru) |
-| `--hl` / `--hl-line` | emas transparan | emas transparan | sorotan KWIC dan Peta sisipan |
-| `--g1 --g2 --g3` | #A8873A #6B5B95 #2C7A8C | #CDAE66 #B3A5D6 #6CC3D1 | kelompok surah pada Graf akar |
-| `--tb-nomina --tb-verba --tb-ajektiva --tb-nama-diri --tb-pronomina --tb-partikel` | #3E4C63 #2A7A2E #7A3E9D #0B7285 #94560F #B42318 | #C3CEDD #86D28F #D2A8F0 #6FD3E3 #EDB874 #FF9B8F | kelompok kelas kata pada Treebank (segmen, tag, busur); bukan warna kasus |
+| Token | Nilai | Pemakaian |
+|---|---|---|
+| `--paper` | #FFFFFF | latar halaman (putih bersih) |
+| `--surface` | #FFFFFF | kartu, panel, kontrol, kepala halaman |
+| `--soft` | #F3F4F6 | hover, kode POS, header tabel (abu-abu netral) |
+| `--ink` / `--ink2` | #1C2420 / #4D5650 | teks utama / sekunder (15,9:1 dan 7,6:1 pada putih) |
+| `--line` | #E3E5E8 | pemisah dekoratif saja (abu-abu muda netral) |
+| `--line-strong` | #7B828C | batas input, tombol, chip (3,9:1 pada putih, 3,5:1 pada `--soft`; WCAG 1.4.11) |
+| `--brand` / `--brand-on` | #1F3B2F / #FFFFFF | aksen hijau hutan: tombol utama, garis atas kepala halaman 3 px; bukan blok latar besar |
+| `--brand-text` | #1F3B2F | judul kepala halaman, teks tab aktif, tautan, tombol garis |
+| `--brand-tint` | #E4ECE6 | latar tab aktif, kata terpilih, opsi aktif |
+| `--gold` / `--gold-ink` | #A8873A / #6E5520 | garis ornamen / label kecil dan kaligrafi kepala (7,0:1) |
+| `--warnbg/--warnink/--warnline` | #FFF1CC/#6B4200/#E0B84A | lencana draf |
+| `--focus` | #1F3B2F | cincin fokus 3 px (bukan biru marfūʿ) |
+| `--link` | = `--brand-text` | tautan bergaris bawah (bukan biru) |
+| `--hl` / `--hl-line` | emas transparan | sorotan KWIC dan Peta sisipan |
+| `--code-bg` / `--code-ink` | #F5F6F7 / #1C2420 | blok kode dan JSON (terang, 14,7:1) |
+| `--g1 --g2 --g3` | #A8873A #6B5B95 #2C7A8C | kelompok surah pada Graf akar |
+| `--tb-nomina --tb-verba --tb-ajektiva --tb-nama-diri --tb-pronomina --tb-partikel` | #3E4C63 #2A7A2E #7A3E9D #0B7285 #94560F #B42318 | kelompok kelas kata pada Treebank (segmen, tag, busur); bukan warna kasus |
 
 **Warna kasus tidak diubah** dan hanya dipakai untuk makna gramatikal:
-`--rafa #2556C4`, `--nashb #17795A`, `--jarr #A23B72`, `--mabni #5D6B7A`, `--jazm #B45309`, `--tree #2F4B9C`
-(gelap: `#86A9FF #55C9A1 #E68FC0 #A5B3C4 #EBA662 #93A9F6`). Hijau merek #1F3B2F berbeda kecerahan 2,27:1 dari manṣūb #17795A
+`--rafa #2556C4`, `--nashb #17795A`, `--jarr #A23B72`, `--mabni #5D6B7A`, `--jazm #B45309`, `--tree #2F4B9C`. Hijau merek #1F3B2F berbeda kecerahan 2,27:1 dari manṣūb #17795A
 dan tidak pernah dipakai untuk teks Arab, garis kata, atau fokus.
 
 Spasi: `--s1 4 · --s2 8 · --s3 12 · --s4 16 · --s5 24 · --s6 32 · --s7 48` (px).
@@ -81,6 +82,6 @@ Rujukan dan hitungan memakai `font-variant-numeric: tabular-nums`.
 ## 6. Keputusan terbuka (pemilik)
 
 1. Huruf antarmuka Inter menggantikan Source Sans 3 dan Source Serif 4. Teks Al-Qur'an tetap Amiri, dan Noto Naskh Arabic dipakai hanya untuk Arab antarmuka. Bandingkan tangkapan sebelum/sesudah.
-2. Palet hijau hutan, gading, dan emas menggantikan kepala navy dengan ilustrasi masjid. Ilustrasi itu dihapus dari kepala, dan kaligrafi tetap ada dalam ukuran kecil.
+2. Palet hijau hutan dan emas di atas latar putih bersih (Desember 2026: latar gading diganti putih, kepala halaman hijau gelap diganti kepala terang, mode gelap dihapus atas permintaan pemilik) menggantikan kepala navy dengan ilustrasi masjid. Ilustrasi itu dihapus dari kepala, dan kaligrafi tetap ada dalam ukuran kecil.
 3. Graf akar memakai 3 kelompok warna, bukan 21 warna surah. Alternatifnya mode daftar atau graf ego di ponsel (brief butir 9).
-4. Belum dikerjakan dari brief: permalink `#baca/2/3/1` dan kotak Kutip, KWIC baru, navigasi seluler tiga segmen, indeks huruf pada Akar kata, dan sakelar tema `[data-theme]`.
+4. Belum dikerjakan dari brief: permalink `#baca/2/3/1` dan kotak Kutip, KWIC baru, navigasi seluler tiga segmen, indeks huruf pada Akar kata, dan sakelar tema `[data-theme]` (tidak relevan lagi: pemilik memilih satu tema terang).

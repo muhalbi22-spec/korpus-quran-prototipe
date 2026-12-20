@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796247582.113429,
-    "seen": 1796247636.013084,
-    "ast_hash": "e0e08be3814533dfade379937beca838",
+    "mtime": 1797763526.0884273,
+    "seen": 1797763575.7451575,
+    "ast_hash": "d27c9aa934a4fe70238c17a4f3140127",
     "semantic_hash": ""
   },
   ".claude/settings.json": {
@@ -168,9 +168,9 @@
     "semantic_hash": ""
   },
   "docs/design/SYSTEM.md": {
-    "mtime": 1796061673.2798142,
-    "seen": 1796247636.0130672,
-    "ast_hash": "d003b81acea103b2428872508d6989c3",
+    "mtime": 1797761961.1256084,
+    "seen": 1797761964.211164,
+    "ast_hash": "bc4af52c6ab42ce11a45262a298c72f3",
     "semantic_hash": ""
   },
   "docs/design/riset-2026-11.md": {

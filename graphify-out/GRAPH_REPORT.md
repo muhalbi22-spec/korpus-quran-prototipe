@@ -1,7 +1,7 @@
-# Graph Report - korpus-quran-prototipe  (2026-12-15)
+# Graph Report - korpus-quran-prototipe  (2026-12-20)
 
 ## Corpus Check
-- 77 files · ~235,054 words
+- 77 files · ~235,043 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .jsonc 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0a04d5ee`
+- Built from commit: `212abd7f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -73,9 +73,9 @@
 3. `renderView()` - 16 edges
 4. `chatAyat()` - 15 edges
 5. `labelPadanan()` - 14 edges
-6. `baca() tab` - 12 edges
-7. `sisipan() tab` - 12 edges
-8. `runSearch()` - 12 edges
+6. `sisipan() tab` - 12 edges
+7. `runSearch()` - 12 edges
+8. `baca() tab` - 12 edges
 9. `fetch()` - 11 edges
 10. `Findings` - 11 edges
 

@@ -34,32 +34,34 @@
 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1F3B2F">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light only">
 <title>Prototipe Korpus Al-Qur’an Terjemahan Indonesia: Al-Fātiḥah, Al-Baqarah 1–6, Al-‘Alaq, dan Al-Qadr sampai An-Nās</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@700&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@700&family=Noto+Naskh+Arabic:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ==========================================================================
    Sistem desain Korpus Al-Qur'an Terjemahan Indonesia (lihat docs/design/SYSTEM.md)
-   Satu lapisan token: :root (terang) + satu blok gelap (prefers-color-scheme).
+   Satu tema saja: terang, putih bersih. Tidak ada mode gelap; situs tetap terang
+   walau perangkat memakai mode gelap (color-scheme: light only).
    Warna kasus (--rafa --nashb --jarr --jazm --mabni --tree) bermakna gramatikal dan TIDAK diubah.
    ========================================================================== */
 :root{
-  color-scheme:light;
-  /* Permukaan dan teks: kertas gading */
-  --paper:#F6F1E6; --surface:#FFFDF8; --soft:#EFE8D8;
+  color-scheme:light only;
+  /* Permukaan dan teks: putih bersih, abu-abu netral */
+  --paper:#FFFFFF; --surface:#FFFFFF; --soft:#F3F8F5;
   --ink:#1C2420; --ink2:#4D5650;
-  --line:#DED4BF;          /* pemisah dekoratif saja */
-  --line-strong:#8F8266;   /* batas kontrol dan chip interaktif, >= 3:1 (WCAG 1.4.11) */
-  /* Merek: hijau hutan, hanya untuk chrome (kepala, tab aktif, tombol utama) */
-  --brand:#1F3B2F; --brand-on:#F6F1E6; --brand-text:#1F3B2F; --brand-tint:#E4ECE6; --brand-line:#1F3B2F;
+  --line:#DDE8E1;          /* pemisah dekoratif saja */
+  --line-strong:#7B828C;   /* batas kontrol dan chip interaktif, >= 3:1 (WCAG 1.4.11) */
+  /* Merek: hijau hutan sebagai aksen (judul, tab aktif, tombol utama, fokus), bukan blok latar besar */
+  --brand:#134E3A; --brand-on:#FFFFFF; --brand-text:#134E3A; --brand-tint:#E8F4EE; --brand-line:#134E3A;
   /* Emas redup: ornamen dan label kecil */
   --gold:#A8873A; --gold-ink:#6E5520;
   /* Status draf / peringatan */
   --warnbg:#FFF1CC; --warnink:#6B4200; --warnline:#E0B84A;
   /* Interaksi: fokus dan tautan sengaja tidak memakai biru marfu' */
-  --focus:#1F3B2F; --link:var(--brand-text);
+  --focus:#134E3A; --link:var(--brand-text);
   --hl:rgba(168,135,58,.24); --hl-line:#6E5520;
   /* Warna kasus (tidak diubah) */
   --rafa:#2556C4; --nashb:#17795A; --jarr:#A23B72; --mabni:#5D6B7A; --jazm:#B45309; --tree:#2F4B9C;
@@ -72,9 +74,9 @@
   /* Lencana rencana dan label Lab */
   --plan-bg:#E8EEFB; --plan-line:#B8C7EE; --plan-ink:#1F3A7A;
   --lab-din-bg:#E3F4EC; --lab-din-ink:#11573F; --lab-tp-bg:#EEF0F3; --lab-tp-ink:#4A5A70;
-  --fn:#B42318; --code-bg:#1C2420; --code-ink:#ECE7DA;
+  --fn:#B42318; --code-bg:#F5F6F7; --code-ink:#1C2420;
   /* Huruf */
-  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
   --serif:var(--sans);
   --arab-quran:'Amiri','Amiri Quran','Scheherazade New','Noto Naskh Arabic','Traditional Arabic','Geeza Pro',serif;
   --arab-ui:'Noto Naskh Arabic','Amiri','Geeza Pro','Segoe UI',serif;
@@ -85,34 +87,12 @@
   /* Spasi */
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px;
   /* Radius */
-  --r-sm:6px; --r-md:10px; --r-lg:14px;
+  --r-sm:6px; --r-md:10px; --r-lg:18px;
   /* Bayangan */
-  --sh-1:0 1px 2px rgb(30 36 32/.06);
+  --sh-1:0 1px 2px rgba(19,78,58,.04),0 8px 24px -12px rgba(19,78,58,.10);
   --sh-2:0 8px 24px -12px rgb(30 36 32/.25);
   /* Ukuran chrome lengket (diisi JS) */
   --tabs-h:56px; --ctx-h:0px;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    color-scheme:dark;
-    --paper:#0F1512; --surface:#161E1A; --soft:#1D2722;
-    --ink:#ECE7DA; --ink2:#B3B9AE;
-    --line:#2C3832; --line-strong:#6B7C72;
-    --brand:#1F3B2F; --brand-on:#F6F1E6; --brand-text:#A9CDB8; --brand-tint:#22312A; --brand-line:#A9CDB8;
-    --gold:#CDAE66; --gold-ink:#D9BF80;
-    --warnbg:#3D3112; --warnink:#F0D58A; --warnline:#8A6B1F;
-    --focus:#D9BF80;
-    --hl:rgba(205,174,102,.26); --hl-line:#D9BF80;
-    --rafa:#86A9FF; --nashb:#55C9A1; --jarr:#E68FC0; --mabni:#A5B3C4; --jazm:#EBA662; --tree:#93A9F6;
-    --s-ruj:#1F2D4D; --s-taf:#47213A; --s-str:#26364B; --s-bel:#3D3112;
-    --g1:#CDAE66; --g2:#B3A5D6; --g3:#6CC3D1;
-    --tb-nomina:#C3CEDD; --tb-verba:#86D28F; --tb-ajektiva:#D2A8F0; --tb-nama-diri:#6FD3E3; --tb-pronomina:#EDB874; --tb-partikel:#FF9B8F;
-    --plan-bg:#1D2A47; --plan-line:#34497C; --plan-ink:#C3D2FF;
-    --lab-din-bg:#123326; --lab-din-ink:#9EE7C6; --lab-tp-bg:#223246; --lab-tp-ink:#AFBDCD;
-    --fn:#FF9B90; --code-bg:#0A0F0C; --code-ink:#ECE7DA;
-    --sh-1:0 1px 2px rgb(0 0 0/.4);
-    --sh-2:0 10px 28px -12px rgb(0 0 0/.7);
-  }
 }
 
 /* ---------- Dasar ---------- */
@@ -154,26 +134,25 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 .trow .prov{margin-top:4px}
 
 /* ---------- Kepala halaman ringkas ---------- */
-.masthead{background:var(--brand);color:var(--brand-on);border-bottom:2px solid var(--gold)}
+.masthead{background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line)}
 .mh-in{max-width:1180px;margin:0 auto;padding:10px var(--s4);display:flex;align-items:center;gap:var(--s3) var(--s4);flex-wrap:wrap}
-.callig{font-family:var(--callig);font-weight:700;font-size:1.55rem;line-height:1.7;color:var(--gold);margin:0;flex:0 0 auto;white-space:nowrap}
-@media (prefers-color-scheme: dark){.masthead .callig{color:#D9BF80}}
-.mh-title{flex:1 1 320px;min-width:0;border-left:1px solid rgba(205,174,102,.45);padding-left:var(--s4)}
-.masthead h1{color:var(--brand-on);font-size:var(--fs-md);font-weight:650}
-.masthead .sub{color:#D3DBD3;font-size:var(--fs-xs);line-height:1.5;max-width:92ch;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.callig{font-family:var(--callig);font-weight:700;font-size:1.5rem;line-height:1.75;color:var(--brand);margin:0;flex:0 0 auto;white-space:nowrap;padding:1px 14px 3px;border-top:2px solid var(--brand);border-bottom:2px solid var(--brand);background:var(--soft)}
+.mh-title{flex:1 1 320px;min-width:0;border-left:1px solid var(--line);padding-left:var(--s4)}
+.masthead h1{color:var(--brand-text);font-size:var(--fs-md);font-weight:650}
+.masthead .sub{color:var(--ink2);font-size:var(--fs-xs);line-height:1.5;max-width:92ch;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .masthead .status{flex:0 1 auto;justify-content:flex-end}
-.masthead .badge{background:rgba(246,241,230,.08);border-color:rgba(246,241,230,.4);color:#EDE8DC}
-.masthead .badge.warn{background:#F3E2B0;border-color:#F3E2B0;color:#4A3300;font-weight:600}
+.masthead .badge{background:var(--surface);border-color:var(--line-strong);color:var(--ink2)}
+.masthead .badge.warn{background:var(--warnbg);border-color:var(--warnline);color:var(--warnink);font-weight:600}
 
 /* ---------- Navigasi tab berkelompok ---------- */
 .tabs{position:sticky;top:0;z-index:20;display:flex;align-items:stretch;gap:0;overflow-x:auto;scrollbar-width:thin;
   background:var(--surface);border-bottom:1px solid var(--line);
-  padding:4px max(var(--s4),calc((100% - 1180px)/2 + var(--s4))) 0}
+  padding:4px max(var(--s4),calc((100% - 1180px)/2 + var(--s4))) 4px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px)}
 .tabs .tg{display:flex;flex-direction:column;flex:0 0 auto}
 .tabs .tg-l{font-size:.6875rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);padding:2px 12px 0;line-height:1.4}
 .tabs .tg-b{display:flex;gap:2px}
 .tabs .tg-sep{flex:0 0 1px;align-self:stretch;background:var(--line);margin:8px 10px}
-.tabs button{flex:0 0 auto;border:0;background:transparent;font:inherit;font-size:var(--fs-sm);font-weight:500;color:var(--ink2);padding:8px 12px 10px;min-height:44px;cursor:pointer;white-space:nowrap;border-radius:var(--r-sm) var(--r-sm) 0 0;box-shadow:inset 0 -3px 0 transparent;transition:background-color .15s,color .15s,box-shadow .15s}
+.tabs button{flex:0 0 auto;border:0;background:transparent;font:inherit;font-size:var(--fs-sm);font-weight:500;color:var(--ink2);padding:8px 12px 10px;min-height:44px;cursor:pointer;white-space:nowrap;border-radius:8px;box-shadow:inset 0 -3px 0 transparent;transition:background-color .15s,color .15s,box-shadow .15s}
 .tabs button:hover{color:var(--ink);background:var(--soft)}
 .tabs button[aria-selected="true"]{color:var(--brand-text);font-weight:650;background:var(--brand-tint);box-shadow:inset 0 -3px 0 var(--brand-line)}
 .tabs button:focus-visible{outline-offset:-3px}
@@ -574,10 +553,28 @@ footer p{margin:0 0 6px}
 @media (prefers-reduced-motion: reduce){*,*::before{transition:none !important}}
 .skip:focus{position:fixed;left:12px;top:12px;z-index:100;width:auto;height:auto;margin:0;padding:10px 14px;clip:auto;overflow:visible;white-space:normal;background:var(--surface);color:var(--brand-text);border:2px solid var(--focus);border-radius:var(--r-sm)}
 .entry,.card,.pblock{scroll-margin-top:calc(var(--tabs-h) + var(--ctx-h) + 12px)}
+/* ---------- Bingkai kaligrafi ramping (atas dan bawah) ---------- */
+.cf{background:var(--surface);text-align:center;overflow:hidden}
+.cf.top{border-top:3px solid var(--brand);border-bottom:1px solid var(--line)}
+.cf.bottom{border-top:1px solid var(--line);border-bottom:3px solid var(--brand);margin-top:var(--s5)}
+.cf-pat{height:8px;background-color:var(--soft);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='8' viewBox='0 0 28 8'%3E%3Cpath d='M0 4 L7 1 L14 4 L21 7 L28 4 M0 4 L7 7 L14 4 L21 1 L28 4' fill='none' stroke='%23134E3A' stroke-opacity='0.34' stroke-width='1'/%3E%3Ccircle cx='14' cy='4' r='1.1' fill='%23A98636' fill-opacity='0.7'/%3E%3C/svg%3E");background-repeat:repeat-x;background-position:center}
+.cf-in{max-width:1180px;margin:0 auto;padding:2px var(--s4);display:flex;align-items:center;justify-content:center;gap:14px}
+.cf-line{flex:1 1 40px;max-width:180px;height:1.5px;background:linear-gradient(90deg,transparent,rgba(19,78,58,.4),var(--gold));position:relative}
+.cf-line.r{background:linear-gradient(270deg,transparent,rgba(19,78,58,.4),var(--gold))}
+.cf-line::after{content:"\25C6";position:absolute;top:50%;transform:translateY(-52%);font-size:8px;color:var(--gold-ink)}
+.cf-line.l::after{right:-5px}.cf-line.r::after{left:-5px}
+.cf-ar{margin:0;font-family:var(--arab-quran);font-weight:700;font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.9;color:var(--brand);direction:rtl}
+@media (max-width:560px){.cf-line{display:none}.cf-ar{font-size:1rem}}
+.word:hover{transform:translateY(-1px)}
 </style>
 </head>
 <body>
 <a class="sr skip" href="#view">Langsung ke isi</a>
+<div class="cf top" role="note" aria-label="QS Al-Ḥijr [15]: 9" title="QS Al-Ḥijr [15]: 9">
+  <div class="cf-pat" aria-hidden="true"></div>
+  <div class="cf-in"><span class="cf-line l" aria-hidden="true"></span><p class="cf-ar" lang="ar" dir="rtl">إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ</p><span class="cf-line r" aria-hidden="true"></span></div>
+  <div class="cf-pat" aria-hidden="true"></div>
+</div>
 <header class="masthead">
   <div class="mh-in">
     <p class="callig" lang="ar" dir="rtl">الْقُرْآنُ الْكَرِيمُ</p>
@@ -596,6 +593,11 @@ footer p{margin:0 0 6px}
     <p>Teks Arab mengikuti riwayat Ḥafṣ ʿan ʿĀṣim dan disalin apa adanya, tanpa perubahan, dari <a href="https://tanzil.net/" target="_blank" rel="noopener">Tanzil Quran Text (Uthmani, Versi 1.1)</a>, Copyright © 2007–2026 Tanzil Project, lisensi Creative Commons Attribution 3.0. Penomoran ayat mengikuti mushaf standar Indonesia: basmalah dihitung ayat 1 pada Al-Fātiḥah dan tidak dinomori pada surah lain.</p>
     <p>Sumber terjemahan: <a href="https://quran.kemenag.go.id/" target="_blank" rel="noopener">Qur’an Kemenag (LPMQ)</a> , <a href="https://quran.nu.or.id/" target="_blank" rel="noopener">NU Online</a>, <a href="https://quran.muhammadiyah.or.id/" target="_blank" rel="noopener">QuranMu Digital (Muhammadiyah)</a>, A. Hassan, <em>Al-Furqan (Tafsir Qur’an)</em>, Penerbit Al-Ikhwan, Surabaya, dan Muhammad Thalib, <em>Al-Qur’anul Karim Tarjamah Tafsiriyah</em>, CV Qolam Mas, Solo, 2012. Ringkasan Tafsir Al-Mishbah karya M. Quraish Shihab dimuat sebagai contoh awal.</p>
   </footer>
+</div>
+<div class="cf bottom" role="note" aria-label="HR. al-Bukhari no. 5027" title="HR. al-Bukhari no. 5027">
+  <div class="cf-pat" aria-hidden="true"></div>
+  <div class="cf-in"><span class="cf-line l" aria-hidden="true"></span><p class="cf-ar" lang="ar" dir="rtl">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</p><span class="cf-line r" aria-hidden="true"></span></div>
+  <div class="cf-pat" aria-hidden="true"></div>
 </div>
 
 <script>
